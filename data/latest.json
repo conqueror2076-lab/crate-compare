@@ -9,7 +9,7 @@
   "n_releases": 57,
   "license": "MIT OR Apache-2.0",
   "python": "1.85.0",
-  "deps": 3257334150,
+  "deps": 3270682472,
   "topics": [
    "Data structures",
    "No standard library"
@@ -24,7 +24,7 @@
   ],
   "repo": "https://github.com/rust-lang/hashbrown",
   "home": "",
-  "downloads": 968706339,
+  "downloads": 976735223,
   "rank": 1
  },
  {
@@ -37,7 +37,7 @@
   "n_releases": 363,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 3209559595,
+  "deps": 3223425484,
   "topics": [
    "Parser implementations",
    "Procedural macro helpers"
@@ -52,7 +52,7 @@
   ],
   "repo": "https://github.com/dtolnay/syn",
   "home": "",
-  "downloads": 964933496,
+  "downloads": 973236071,
   "rank": 2
  },
  {
@@ -65,7 +65,7 @@
   "n_releases": 48,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 2756779864,
+  "deps": 2769263136,
   "topics": [
    "No standard library",
    "Operating systems"
@@ -74,35 +74,8 @@
   "keywords": [],
   "repo": "https://github.com/rust-random/getrandom",
   "home": "",
-  "downloads": 879664726,
+  "downloads": 887245392,
   "rank": 3
- },
- {
-  "name": "rand",
-  "slug": "rand",
-  "summary": "Random number generators and other randomness functionality.",
-  "version": "0.10.4",
-  "released": "2026-11-15",
-  "first_release": "2015-02-03",
-  "n_releases": 95,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.85",
-  "deps": 2294254242,
-  "topics": [
-   "Algorithms",
-   "No standard library"
-  ],
-  "tags": [
-   "Algorithms"
-  ],
-  "keywords": [
-   "random",
-   "rng"
-  ],
-  "repo": "https://github.com/rust-random/rand",
-  "home": "https://rust-random.github.io/book",
-  "downloads": 686710192,
-  "rank": 4
  },
  {
   "name": "rand_core",
@@ -114,7 +87,7 @@
   "n_releases": 42,
   "license": "MIT/Apache-2.0",
   "python": "Not specified",
-  "deps": 2315424675,
+  "deps": 2324891164,
   "topics": [
    "Algorithms",
    "No standard library"
@@ -128,7 +101,34 @@
   ],
   "repo": "https://github.com/rust-lang-nursery/rand",
   "home": "https://crates.io/crates/rand_core",
-  "downloads": 686482210,
+  "downloads": 692356973,
+  "rank": 4
+ },
+ {
+  "name": "rand",
+  "slug": "rand",
+  "summary": "Random number generators and other randomness functionality.",
+  "version": "0.10.4",
+  "released": "2026-11-15",
+  "first_release": "2015-02-03",
+  "n_releases": 95,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.85",
+  "deps": 2303560832,
+  "topics": [
+   "Algorithms",
+   "No standard library"
+  ],
+  "tags": [
+   "Algorithms"
+  ],
+  "keywords": [
+   "random",
+   "rng"
+  ],
+  "repo": "https://github.com/rust-random/rand",
+  "home": "https://rust-random.github.io/book",
+  "downloads": 692344633,
   "rank": 5
  },
  {
@@ -141,7 +141,7 @@
   "n_releases": 64,
   "license": "MIT OR Apache-2.0",
   "python": "1.56.0",
-  "deps": 2374824224,
+  "deps": 2383275674,
   "topics": [
    "No standard library"
   ],
@@ -154,7 +154,7 @@
   ],
   "repo": "https://github.com/bitflags/bitflags",
   "home": "https://github.com/bitflags/bitflags",
-  "downloads": 632677510,
+  "downloads": 637460165,
   "rank": 6
  },
  {
@@ -167,7 +167,7 @@
   "n_releases": 45,
   "license": "MIT OR Apache-2.0",
   "python": "1.71.0",
-  "deps": 2071863684,
+  "deps": 2080383848,
   "topics": [
    "Encoding"
   ],
@@ -182,7 +182,7 @@
   ],
   "repo": "https://github.com/marshallpierce/rust-base64",
   "home": "",
-  "downloads": 579399664,
+  "downloads": 585216277,
   "rank": 7
  },
  {
@@ -195,7 +195,7 @@
   "n_releases": 92,
   "license": "MIT OR Apache-2.0",
   "python": "1.77",
-  "deps": 1949329712,
+  "deps": 1957379631,
   "topics": [
    "No standard library",
    "Rust patterns"
@@ -208,7 +208,7 @@
   ],
   "repo": "https://github.com/dtolnay/thiserror",
   "home": "",
-  "downloads": 570305716,
+  "downloads": 575176741,
   "rank": 8
  },
  {
@@ -221,13 +221,13 @@
   "n_releases": 91,
   "license": "MIT OR Apache-2.0",
   "python": "1.77",
-  "deps": 1949482227,
+  "deps": 1957531857,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/dtolnay/thiserror",
   "home": "",
-  "downloads": 570225536,
+  "downloads": 575095933,
   "rank": 9
  },
  {
@@ -240,7 +240,7 @@
   "n_releases": 23,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 2013840849,
+  "deps": 2020576559,
   "topics": [
    "Windows APIs"
   ],
@@ -250,7 +250,7 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 542493604,
+  "downloads": 546249260,
   "rank": 10
  },
  {
@@ -263,7 +263,7 @@
   "n_releases": 95,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 2050660857,
+  "deps": 2057804944,
   "topics": [
    "Procedural macro helpers"
   ],
@@ -276,7 +276,7 @@
   ],
   "repo": "https://github.com/dtolnay/quote",
   "home": "",
-  "downloads": 519994606,
+  "downloads": 523913326,
   "rank": 11
  },
  {
@@ -289,7 +289,7 @@
   "n_releases": 209,
   "license": "MIT OR Apache-2.0",
   "python": "1.65",
-  "deps": 2065366639,
+  "deps": 2072530894,
   "topics": [
    "External FFI bindings",
    "No standard library",
@@ -305,7 +305,7 @@
   ],
   "repo": "https://github.com/rust-lang/libc",
   "home": "",
-  "downloads": 519510465,
+  "downloads": 523539462,
   "rank": 12
  },
  {
@@ -318,7 +318,7 @@
   "n_releases": 57,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 1974180582,
+  "deps": 1981228198,
   "topics": [
    "Data structures",
    "No standard library"
@@ -331,7 +331,7 @@
   ],
   "repo": "https://github.com/indexmap-rs/indexmap",
   "home": "",
-  "downloads": 518386506,
+  "downloads": 522449325,
   "rank": 13
  },
  {
@@ -344,7 +344,7 @@
   "n_releases": 163,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 2040219907,
+  "deps": 2047305597,
   "topics": [
    "Procedural macro helpers"
   ],
@@ -357,7 +357,7 @@
   ],
   "repo": "https://github.com/dtolnay/proc-macro2",
   "home": "",
-  "downloads": 513224581,
+  "downloads": 517129579,
   "rank": 14
  },
  {
@@ -370,7 +370,7 @@
   "n_releases": 27,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1377597856,
+  "deps": 1385101124,
   "topics": [
    "Hardware support",
    "No standard library"
@@ -384,7 +384,7 @@
   ],
   "repo": "https://github.com/RustCrypto/utils",
   "home": "",
-  "downloads": 498808140,
+  "downloads": 503711487,
   "rank": 15
  },
  {
@@ -397,7 +397,7 @@
   "n_releases": 29,
   "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
   "python": "1.71",
-  "deps": 1792850171,
+  "deps": 1799944288,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -412,7 +412,7 @@
   ],
   "repo": "https://github.com/dtolnay/unicode-ident",
   "home": "",
-  "downloads": 498247963,
+  "downloads": 502505551,
   "rank": 16
  },
  {
@@ -425,7 +425,7 @@
   "n_releases": 47,
   "license": "Unlicense OR MIT",
   "python": "1.61",
-  "deps": 1824754413,
+  "deps": 1831577363,
   "topics": [
    "find",
    "search"
@@ -440,7 +440,7 @@
   ],
   "repo": "https://github.com/BurntSushi/memchr",
   "home": "https://github.com/BurntSushi/memchr",
-  "downloads": 496156796,
+  "downloads": 499770764,
   "rank": 17
  },
  {
@@ -453,7 +453,7 @@
   "n_releases": 131,
   "license": "MIT OR Apache-2.0",
   "python": "1.63.0",
-  "deps": 1924080890,
+  "deps": 1930518329,
   "topics": [
    "Algorithms",
    "No dynamic allocation",
@@ -471,7 +471,7 @@
   ],
   "repo": "https://github.com/rust-itertools/itertools",
   "home": "",
-  "downloads": 495291568,
+  "downloads": 499162162,
   "rank": 18
  },
  {
@@ -484,13 +484,13 @@
   "n_releases": 17,
   "license": "MIT OR Apache-2.0",
   "python": "1.32",
-  "deps": 1846833431,
+  "deps": 1853692852,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/cfg-if",
   "home": "",
-  "downloads": 485749950,
+  "downloads": 489889083,
   "rank": 19
  },
  {
@@ -503,7 +503,7 @@
   "n_releases": 186,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 1692816660,
+  "deps": 1699368670,
   "topics": [
    "Encoding",
    "No standard library",
@@ -520,7 +520,7 @@
   ],
   "repo": "https://github.com/serde-rs/json",
   "home": "",
-  "downloads": 464638603,
+  "downloads": 468402314,
   "rank": 20
  },
  {
@@ -533,7 +533,7 @@
   "n_releases": 316,
   "license": "MIT OR Apache-2.0",
   "python": "1.56",
-  "deps": 1785262417,
+  "deps": 1791729068,
   "topics": [
    "Encoding",
    "No dynamic allocation",
@@ -548,7 +548,7 @@
   ],
   "repo": "https://github.com/serde-rs/serde",
   "home": "https://serde.rs",
-  "downloads": 461536875,
+  "downloads": 465148212,
   "rank": 21
  },
  {
@@ -561,7 +561,7 @@
   "n_releases": 38,
   "license": "MIT OR Apache-2.0",
   "python": "1.68",
-  "deps": 1726212135,
+  "deps": 1732839189,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -575,7 +575,7 @@
   ],
   "repo": "https://github.com/dtolnay/itoa",
   "home": "",
-  "downloads": 459632339,
+  "downloads": 463540728,
   "rank": 22
  },
  {
@@ -588,7 +588,7 @@
   "n_releases": 69,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1460351605,
+  "deps": 1467094876,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -603,7 +603,7 @@
   ],
   "repo": "https://github.com/RustCrypto/traits",
   "home": "",
-  "downloads": 458924638,
+  "downloads": 463292610,
   "rank": 23
  },
  {
@@ -616,7 +616,7 @@
   "n_releases": 41,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1429958007,
+  "deps": 1436588047,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -630,7 +630,7 @@
   ],
   "repo": "https://github.com/RustCrypto/utils",
   "home": "",
-  "downloads": 452532532,
+  "downloads": 456822027,
   "rank": 24
  },
  {
@@ -643,7 +643,7 @@
   "n_releases": 271,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 1698239473,
+  "deps": 1704527276,
   "topics": [
    "No dynamic allocation",
    "No standard library"
@@ -656,7 +656,7 @@
   ],
   "repo": "https://github.com/serde-rs/serde",
   "home": "https://serde.rs",
-  "downloads": 448994894,
+  "downloads": 452539151,
   "rank": 25
  },
  {
@@ -669,7 +669,7 @@
   "n_releases": 35,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1250313334,
+  "deps": 1256960599,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -683,7 +683,7 @@
   ],
   "repo": "https://github.com/RustCrypto/traits",
   "home": "",
-  "downloads": 446351609,
+  "downloads": 450655801,
   "rank": 26
  },
  {
@@ -696,7 +696,7 @@
   "n_releases": 16,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1743172160,
+  "deps": 1748750428,
   "topics": [
    "Algorithms",
    "No standard library"
@@ -711,7 +711,7 @@
   ],
   "repo": "https://github.com/rust-random/rand",
   "home": "https://rust-random.github.io/book",
-  "downloads": 433230439,
+  "downloads": 436446292,
   "rank": 27
  },
  {
@@ -724,7 +724,7 @@
   "n_releases": 65,
   "license": "MIT OR Apache-2.0",
   "python": "1.71.0",
-  "deps": 1604776220,
+  "deps": 1610768868,
   "topics": [
    "Debugging"
   ],
@@ -736,7 +736,7 @@
   ],
   "repo": "https://github.com/rust-lang/log",
   "home": "",
-  "downloads": 422267503,
+  "downloads": 425699321,
   "rank": 28
  },
  {
@@ -749,7 +749,7 @@
   "n_releases": 10,
   "license": "MIT OR Apache-2.0",
   "python": "1.56",
-  "deps": 930700833,
+  "deps": 936717471,
   "topics": [
    "Encoding",
    "No dynamic allocation",
@@ -764,7 +764,7 @@
   ],
   "repo": "https://github.com/serde-rs/serde",
   "home": "https://serde.rs",
-  "downloads": 420597364,
+  "downloads": 424171546,
   "rank": 29
  },
  {
@@ -777,7 +777,7 @@
   "n_releases": 52,
   "license": "MIT OR Apache-2.0",
   "python": "1.88",
-  "deps": 1303029692,
+  "deps": 1309312298,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -792,7 +792,7 @@
   ],
   "repo": "https://github.com/RustCrypto/hashes",
   "home": "",
-  "downloads": 419803346,
+  "downloads": 423935765,
   "rank": 30
  },
  {
@@ -805,7 +805,7 @@
   "n_releases": 234,
   "license": "MIT OR Apache-2.0",
   "python": "1.65.0",
-  "deps": 1589033336,
+  "deps": 1595002044,
   "topics": [
    "Build Utils"
   ],
@@ -817,7 +817,7 @@
   ],
   "repo": "https://github.com/rust-lang/cc-rs",
   "home": "https://github.com/rust-lang/cc-rs",
-  "downloads": 415475766,
+  "downloads": 419003251,
   "rank": 31
  },
  {
@@ -830,7 +830,7 @@
   "n_releases": 90,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 1531606883,
+  "deps": 1537452448,
   "topics": [
    "Data structures"
   ],
@@ -845,7 +845,7 @@
   ],
   "repo": "https://github.com/smallvec/smallvec",
   "home": "https://smallvec.rs",
-  "downloads": 412761410,
+  "downloads": 416228062,
   "rank": 32
  },
  {
@@ -858,7 +858,7 @@
   "n_releases": 67,
   "license": "MIT OR Apache-2.0",
   "python": "1.65",
-  "deps": 1601560333,
+  "deps": 1607383084,
   "topics": [
    "Memory management",
    "Rust patterns"
@@ -872,36 +872,8 @@
   ],
   "repo": "https://github.com/matklad/once_cell",
   "home": "",
-  "downloads": 412738606,
+  "downloads": 416126610,
   "rank": 33
- },
- {
-  "name": "socket2",
-  "slug": "socket2",
-  "summary": "Utilities for handling networking sockets with a maximal amount of configuration\npossible intended.",
-  "version": "0.6.5",
-  "released": "2026-07-13",
-  "first_release": "2017-06-07",
-  "n_releases": 59,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.70",
-  "deps": 1556442007,
-  "topics": [
-   "API bindings",
-   "Network programming"
-  ],
-  "tags": [
-   "Network programming"
-  ],
-  "keywords": [
-   "io",
-   "network",
-   "socket"
-  ],
-  "repo": "https://github.com/rust-lang/socket2",
-  "home": "https://github.com/rust-lang/socket2",
-  "downloads": 405000632,
-  "rank": 34
  },
  {
   "name": "winnow",
@@ -913,7 +885,7 @@
   "n_releases": 112,
   "license": "MIT",
   "python": "1.65.0",
-  "deps": 1242678154,
+  "deps": 1248249396,
   "topics": [
    "Parsing tools"
   ],
@@ -929,7 +901,35 @@
   ],
   "repo": "https://github.com/winnow-rs/winnow",
   "home": "",
-  "downloads": 404895074,
+  "downloads": 408218242,
+  "rank": 34
+ },
+ {
+  "name": "socket2",
+  "slug": "socket2",
+  "summary": "Utilities for handling networking sockets with a maximal amount of configuration\npossible intended.",
+  "version": "0.6.5",
+  "released": "2026-07-13",
+  "first_release": "2017-06-07",
+  "n_releases": 59,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.70",
+  "deps": 1561747401,
+  "topics": [
+   "API bindings",
+   "Network programming"
+  ],
+  "tags": [
+   "Network programming"
+  ],
+  "keywords": [
+   "io",
+   "network",
+   "socket"
+  ],
+  "repo": "https://github.com/rust-lang/socket2",
+  "home": "https://github.com/rust-lang/socket2",
+  "downloads": 408062184,
   "rank": 35
  },
  {
@@ -942,7 +942,7 @@
   "n_releases": 11,
   "license": "MIT OR Apache-2.0",
   "python": "1.56",
-  "deps": 1629536178,
+  "deps": 1634900426,
   "topics": [
    "No standard library"
   ],
@@ -956,7 +956,7 @@
   ],
   "repo": "https://github.com/withoutboats/heck",
   "home": "",
-  "downloads": 404631927,
+  "downloads": 407765222,
   "rank": 36
  },
  {
@@ -969,7 +969,7 @@
   "n_releases": 18,
   "license": "Apache-2.0 OR MIT",
   "python": "1.0",
-  "deps": 1627904384,
+  "deps": 1633410634,
   "topics": [
    "Build Utils"
   ],
@@ -983,7 +983,7 @@
   ],
   "repo": "https://github.com/cuviper/autocfg",
   "home": "",
-  "downloads": 402051553,
+  "downloads": 405161542,
   "rank": 37
  },
  {
@@ -996,13 +996,13 @@
   "n_releases": 80,
   "license": "MIT OR Apache-2.0",
   "python": "1.65",
-  "deps": 1773740925,
+  "deps": 1779327306,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/regex",
   "home": "https://github.com/rust-lang/regex/tree/master/regex-syntax",
-  "downloads": 397548672,
+  "downloads": 400662759,
   "rank": 38
  },
  {
@@ -1015,7 +1015,7 @@
   "n_releases": 171,
   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
   "python": "1.65",
-  "deps": 1471842307,
+  "deps": 1477281262,
   "topics": [
    "Date and time",
    "Filesystem",
@@ -1037,7 +1037,7 @@
   ],
   "repo": "https://github.com/bytecodealliance/rustix",
   "home": "",
-  "downloads": 395409266,
+  "downloads": 398672996,
   "rank": 39
  },
  {
@@ -1050,7 +1050,7 @@
   "n_releases": 9,
   "license": "MIT OR Apache-2.0",
   "python": "1.46.0",
-  "deps": 1161733158,
+  "deps": 1167507761,
   "topics": [
    "Command-line interface",
    "Parser implementations"
@@ -1062,7 +1062,7 @@
   "keywords": [],
   "repo": "https://github.com/comex/rust-shlex",
   "home": "",
-  "downloads": 392155154,
+  "downloads": 395800811,
   "rank": 40
  },
  {
@@ -1075,7 +1075,7 @@
   "n_releases": 43,
   "license": "MIT OR Apache-2.0",
   "python": "1.65",
-  "deps": 1571940514,
+  "deps": 1577333711,
   "topics": [
    "Text processing"
   ],
@@ -1091,7 +1091,7 @@
   ],
   "repo": "https://github.com/rust-lang/regex",
   "home": "https://github.com/rust-lang/regex/tree/master/regex-automata",
-  "downloads": 386000607,
+  "downloads": 389055584,
   "rank": 41
  },
  {
@@ -1104,7 +1104,7 @@
   "n_releases": 37,
   "license": "MIT",
   "python": "1.71",
-  "deps": 754387328,
+  "deps": 759899819,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -1118,7 +1118,7 @@
   ],
   "repo": "https://github.com/dtolnay/zmij",
   "home": "",
-  "downloads": 384943169,
+  "downloads": 388267357,
   "rank": 42
  },
  {
@@ -1131,7 +1131,7 @@
   "n_releases": 7,
   "license": "Zlib",
   "python": "1.60",
-  "deps": 893958920,
+  "deps": 899482684,
   "topics": [
    "Algorithms",
    "No standard library"
@@ -1145,7 +1145,7 @@
   ],
   "repo": "https://github.com/orlp/foldhash",
   "home": "",
-  "downloads": 374179604,
+  "downloads": 377829161,
   "rank": 43
  },
  {
@@ -1158,7 +1158,7 @@
   "n_releases": 107,
   "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
   "python": "1.63",
-  "deps": 1387099343,
+  "deps": 1392181282,
   "topics": [
    "External FFI bindings"
   ],
@@ -1170,7 +1170,7 @@
   ],
   "repo": "https://github.com/sunfishcode/linux-raw-sys",
   "home": "",
-  "downloads": 372187728,
+  "downloads": 375177280,
   "rank": 44
  },
  {
@@ -1183,7 +1183,7 @@
   "n_releases": 26,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1103040093,
+  "deps": 1108250773,
   "topics": [
    "Configuration",
    "Encoding",
@@ -1202,7 +1202,7 @@
   ],
   "repo": "https://github.com/toml-rs/toml",
   "home": "",
-  "downloads": 371993938,
+  "downloads": 375136787,
   "rank": 45
  },
  {
@@ -1215,7 +1215,7 @@
   "n_releases": 63,
   "license": "Unlicense OR MIT",
   "python": "1.60.0",
-  "deps": 1448445036,
+  "deps": 1453534211,
   "topics": [
    "Text processing"
   ],
@@ -1231,7 +1231,7 @@
   ],
   "repo": "https://github.com/BurntSushi/aho-corasick",
   "home": "https://github.com/BurntSushi/aho-corasick",
-  "downloads": 369014993,
+  "downloads": 371907493,
   "rank": 46
  },
  {
@@ -1244,7 +1244,7 @@
   "n_releases": 177,
   "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
   "python": "1.56.0",
-  "deps": 1206294207,
+  "deps": 1211154564,
   "topics": [
    "Embedded development",
    "Encoding",
@@ -1265,7 +1265,7 @@
   ],
   "repo": "https://github.com/google/zerocopy",
   "home": "",
-  "downloads": 357063764,
+  "downloads": 359815628,
   "rank": 47
  },
  {
@@ -1278,7 +1278,7 @@
   "n_releases": 45,
   "license": "MIT OR Apache-2.0",
   "python": "1.57.0",
-  "deps": 1314960213,
+  "deps": 1319877370,
   "topics": [
    "Web programming"
   ],
@@ -1290,7 +1290,7 @@
   ],
   "repo": "https://github.com/hyperium/http",
   "home": "",
-  "downloads": 355523744,
+  "downloads": 358481453,
   "rank": 48
  },
  {
@@ -1303,7 +1303,7 @@
   "n_releases": 60,
   "license": "MIT",
   "python": "1.57",
-  "deps": 1337868177,
+  "deps": 1342955107,
   "topics": [
    "Data structures",
    "Network programming"
@@ -1319,7 +1319,7 @@
   ],
   "repo": "https://github.com/tokio-rs/bytes",
   "home": "",
-  "downloads": 354489579,
+  "downloads": 357562449,
   "rank": 49
  },
  {
@@ -1332,7 +1332,7 @@
   "n_releases": 5,
   "license": "Apache-2.0 OR MIT",
   "python": "1.6",
-  "deps": 1123031414,
+  "deps": 1128327196,
   "topics": [
    "Data structures",
    "No standard library"
@@ -1345,7 +1345,7 @@
   ],
   "repo": "https://github.com/indexmap-rs/equivalent",
   "home": "",
-  "downloads": 352321140,
+  "downloads": 355732986,
   "rank": 50
  },
  {
@@ -1358,7 +1358,7 @@
   "n_releases": 170,
   "license": "MIT OR Apache-2.0",
   "python": "1.65",
-  "deps": 1451603819,
+  "deps": 1456449819,
   "topics": [
    "Text processing"
   ],
@@ -1368,7 +1368,7 @@
   "keywords": [],
   "repo": "https://github.com/rust-lang/regex",
   "home": "https://github.com/rust-lang/regex",
-  "downloads": 351970577,
+  "downloads": 354616468,
   "rank": 51
  },
  {
@@ -1381,7 +1381,7 @@
   "n_releases": 32,
   "license": "Apache-2.0 OR MIT",
   "python": "1.37",
-  "deps": 1318001870,
+  "deps": 1323117539,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -1394,7 +1394,7 @@
   ],
   "repo": "https://github.com/taiki-e/pin-project-lite",
   "home": "",
-  "downloads": 349784017,
+  "downloads": 352896539,
   "rank": 52
  },
  {
@@ -1407,7 +1407,7 @@
   "n_releases": 16,
   "license": "MIT OR Apache-2.0",
   "python": "1.65.0",
-  "deps": 753028608,
+  "deps": 758155545,
   "topics": [
    "Build Utils"
   ],
@@ -1419,7 +1419,7 @@
   ],
   "repo": "https://github.com/rust-lang/cc-rs",
   "home": "",
-  "downloads": 346659188,
+  "downloads": 349990293,
   "rank": 53
  },
  {
@@ -1432,7 +1432,7 @@
   "n_releases": 82,
   "license": "MIT",
   "python": "1.71",
-  "deps": 1321830430,
+  "deps": 1326598912,
   "topics": [
    "Asynchronous"
   ],
@@ -1446,7 +1446,7 @@
   ],
   "repo": "https://github.com/tokio-rs/mio",
   "home": "https://github.com/tokio-rs/mio",
-  "downloads": 344254649,
+  "downloads": 347073351,
   "rank": 54
  },
  {
@@ -1459,7 +1459,7 @@
   "n_releases": 126,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1196263593,
+  "deps": 1200918637,
   "topics": [
    "Configuration",
    "Encoding",
@@ -1478,7 +1478,7 @@
   ],
   "repo": "https://github.com/toml-rs/toml",
   "home": "",
-  "downloads": 340432549,
+  "downloads": 343148309,
   "rank": 55
  },
  {
@@ -1491,13 +1491,13 @@
   "n_releases": 39,
   "license": "MIT OR Apache-2.0",
   "python": "1.36",
-  "deps": 1206535252,
+  "deps": 1211252215,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 337685439,
+  "downloads": 340502635,
   "rank": 56
  },
  {
@@ -1510,7 +1510,7 @@
   "n_releases": 34,
   "license": "MIT OR Apache-2.0",
   "python": "1.41.0",
-  "deps": 1178373286,
+  "deps": 1183223352,
   "topics": [
    "No standard library"
   ],
@@ -1518,7 +1518,7 @@
   "keywords": [],
   "repo": "https://github.com/paholg/typenum",
   "home": "",
-  "downloads": 337149309,
+  "downloads": 340092977,
   "rank": 57
  },
  {
@@ -1531,7 +1531,7 @@
   "n_releases": 32,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 1295933865,
+  "deps": 1300777343,
   "topics": [
    "Algorithms",
    "No standard library",
@@ -1547,7 +1547,7 @@
   ],
   "repo": "https://github.com/rust-num/num-traits",
   "home": "https://github.com/rust-num/num-traits",
-  "downloads": 335468961,
+  "downloads": 338392403,
   "rank": 58
  },
  {
@@ -1560,13 +1560,13 @@
   "n_releases": 39,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 1191527937,
+  "deps": 1196199078,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 335097429,
+  "downloads": 337889740,
   "rank": 59
  },
  {
@@ -1579,13 +1579,13 @@
   "n_releases": 36,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 1188649698,
+  "deps": 1193300267,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 333339480,
+  "downloads": 336119862,
   "rank": 60
  },
  {
@@ -1598,7 +1598,7 @@
   "n_releases": 36,
   "license": "MIT OR Apache-2.0",
   "python": "1.63.0",
-  "deps": 1285955297,
+  "deps": 1290475902,
   "topics": [
    "Data structures",
    "No standard library"
@@ -1611,7 +1611,7 @@
   ],
   "repo": "https://github.com/rayon-rs/either",
   "home": "",
-  "downloads": 332385957,
+  "downloads": 334988920,
   "rank": 61
  },
  {
@@ -1624,7 +1624,7 @@
   "n_releases": 9,
   "license": "Apache-2.0 OR MIT",
   "python": "1.77",
-  "deps": 1076344178,
+  "deps": 1080948427,
   "topics": [
    "hash",
    "rustc"
@@ -1638,7 +1638,7 @@
   ],
   "repo": "https://github.com/rust-lang/rustc-hash",
   "home": "",
-  "downloads": 329282353,
+  "downloads": 332097172,
   "rank": 62
  },
  {
@@ -1651,7 +1651,7 @@
   "n_releases": 201,
   "license": "MIT",
   "python": "1.85",
-  "deps": 1247133992,
+  "deps": 1251690107,
   "topics": [
    "Asynchronous",
    "Network programming"
@@ -1668,7 +1668,7 @@
   ],
   "repo": "https://github.com/tokio-rs/tokio",
   "home": "https://tokio.rs",
-  "downloads": 329004268,
+  "downloads": 331722602,
   "rank": 63
  },
  {
@@ -1681,7 +1681,7 @@
   "n_releases": 12,
   "license": "MIT/Apache-2.0",
   "python": "Not specified",
-  "deps": 1294779444,
+  "deps": 1299400970,
   "topics": [
    "rustc",
    "version"
@@ -1695,30 +1695,8 @@
   ],
   "repo": "https://github.com/SergioBenitez/version_check",
   "home": "",
-  "downloads": 328436456,
+  "downloads": 331146801,
   "rank": 64
- },
- {
-  "name": "errno",
-  "slug": "errno",
-  "summary": "Cross-platform interface to the `errno` variable.",
-  "version": "0.3.15",
-  "released": "2026-11-12",
-  "first_release": "2015-03-19",
-  "n_releases": 34,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.56",
-  "deps": 1110967929,
-  "topics": [
-   "No standard library",
-   "Operating systems"
-  ],
-  "tags": [],
-  "keywords": [],
-  "repo": "https://github.com/lambda-fairy/rust-errno",
-  "home": "",
-  "downloads": 321265580,
-  "rank": 65
  },
  {
   "name": "miniz_oxide",
@@ -1730,7 +1708,7 @@
   "n_releases": 47,
   "license": "MIT OR Zlib OR Apache-2.0",
   "python": "Not specified",
-  "deps": 1174708416,
+  "deps": 1179631276,
   "topics": [
    "Compression"
   ],
@@ -1745,8 +1723,8 @@
   ],
   "repo": "https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide",
   "home": "https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide",
-  "downloads": 321214843,
-  "rank": 66
+  "downloads": 324488423,
+  "rank": 65
  },
  {
   "name": "synstructure",
@@ -1758,7 +1736,7 @@
   "n_releases": 30,
   "license": "MIT",
   "python": "1.71",
-  "deps": 968287122,
+  "deps": 973199167,
   "topics": [
    "enum",
    "macros"
@@ -1773,7 +1751,29 @@
   ],
   "repo": "https://github.com/mystor/synstructure",
   "home": "",
-  "downloads": 321009297,
+  "downloads": 324365045,
+  "rank": 66
+ },
+ {
+  "name": "errno",
+  "slug": "errno",
+  "summary": "Cross-platform interface to the `errno` variable.",
+  "version": "0.3.15",
+  "released": "2026-11-12",
+  "first_release": "2015-03-19",
+  "n_releases": 34,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.56",
+  "deps": 1115778718,
+  "topics": [
+   "No standard library",
+   "Operating systems"
+  ],
+  "tags": [],
+  "keywords": [],
+  "repo": "https://github.com/lambda-fairy/rust-errno",
+  "home": "",
+  "downloads": 324244679,
   "rank": 67
  },
  {
@@ -1786,7 +1786,7 @@
   "n_releases": 19,
   "license": "MIT",
   "python": "1.51",
-  "deps": 1191221149,
+  "deps": 1195727894,
   "topics": [
    "Data structures",
    "Memory management",
@@ -1802,7 +1802,7 @@
   ],
   "repo": "https://github.com/tokio-rs/slab",
   "home": "",
-  "downloads": 319903944,
+  "downloads": 322616667,
   "rank": 68
  },
  {
@@ -1815,7 +1815,7 @@
   "n_releases": 30,
   "license": "Apache-2.0 OR MIT",
   "python": "1.63",
-  "deps": 1177748434,
+  "deps": 1182161954,
   "topics": [
    "Algorithms"
   ],
@@ -1831,7 +1831,7 @@
   ],
   "repo": "https://github.com/smol-rs/fastrand",
   "home": "",
-  "downloads": 319611950,
+  "downloads": 322197352,
   "rank": 69
  },
  {
@@ -1844,7 +1844,7 @@
   "n_releases": 35,
   "license": "Apache-2.0 OR BSL-1.0",
   "python": "1.71",
-  "deps": 1391344504,
+  "deps": 1395539657,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -1858,7 +1858,7 @@
   ],
   "repo": "https://github.com/dtolnay/ryu",
   "home": "",
-  "downloads": 314554779,
+  "downloads": 316883705,
   "rank": 70
  },
  {
@@ -1871,7 +1871,7 @@
   "n_releases": 107,
   "license": "MIT OR Apache-2.0",
   "python": "1.68",
-  "deps": 1222851545,
+  "deps": 1227224447,
   "topics": [
    "No standard library",
    "Rust patterns"
@@ -1883,7 +1883,7 @@
   ],
   "repo": "https://github.com/dtolnay/anyhow",
   "home": "",
-  "downloads": 312550845,
+  "downloads": 315107430,
   "rank": 71
  },
  {
@@ -1896,7 +1896,7 @@
   "n_releases": 20,
   "license": "MIT",
   "python": "1.61",
-  "deps": 1133183278,
+  "deps": 1137436772,
   "topics": [
    "Web programming"
   ],
@@ -1908,7 +1908,7 @@
   ],
   "repo": "https://github.com/hyperium/http-body",
   "home": "",
-  "downloads": 309981236,
+  "downloads": 312612146,
   "rank": 72
  },
  {
@@ -1921,7 +1921,7 @@
   "n_releases": 66,
   "license": "MIT OR Apache-2.0",
   "python": "1.68",
-  "deps": 1255398225,
+  "deps": 1259702356,
   "topics": [
    "Data structures",
    "No standard library"
@@ -1934,7 +1934,7 @@
   ],
   "repo": "https://github.com/dtolnay/semver",
   "home": "",
-  "downloads": 309216051,
+  "downloads": 311818041,
   "rank": 73
  },
  {
@@ -1947,7 +1947,7 @@
   "n_releases": 134,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1078022960,
+  "deps": 1082276692,
   "topics": [
    "Configuration",
    "Encoding",
@@ -1966,7 +1966,7 @@
   ],
   "repo": "https://github.com/toml-rs/toml",
   "home": "",
-  "downloads": 308029229,
+  "downloads": 310592388,
   "rank": 74
  },
  {
@@ -1979,7 +1979,7 @@
   "n_releases": 72,
   "license": "MIT",
   "python": "1.65",
-  "deps": 1151424689,
+  "deps": 1155693885,
   "topics": [
    "Data structures",
    "No standard library"
@@ -1993,7 +1993,7 @@
   ],
   "repo": "https://github.com/fizyk20/generic-array.git",
   "home": "",
-  "downloads": 307758368,
+  "downloads": 310323112,
   "rank": 75
  },
  {
@@ -2006,7 +2006,7 @@
   "n_releases": 54,
   "license": "MIT OR Apache-2.0",
   "python": "1.95",
-  "deps": 1361800825,
+  "deps": 1366112064,
   "topics": [
    "Concurrency"
   ],
@@ -2022,7 +2022,7 @@
   ],
   "repo": "https://github.com/Amanieu/parking_lot",
   "home": "",
-  "downloads": 307745814,
+  "downloads": 310229872,
   "rank": 76
  },
  {
@@ -2035,7 +2035,7 @@
   "n_releases": 254,
   "license": "MIT",
   "python": "1.63",
-  "deps": 1179692726,
+  "deps": 1183956446,
   "topics": [
    "HTTP client",
    "HTTP server",
@@ -2053,7 +2053,7 @@
   ],
   "repo": "https://github.com/hyperium/hyper",
   "home": "https://hyper.rs",
-  "downloads": 306212861,
+  "downloads": 308827170,
   "rank": 77
  },
  {
@@ -2066,7 +2066,7 @@
   "n_releases": 8,
   "license": "MIT OR Apache-2.0",
   "python": "1.51",
-  "deps": 1157027568,
+  "deps": 1161486152,
   "topics": [
    "No standard library"
   ],
@@ -2074,7 +2074,7 @@
   "keywords": [],
   "repo": "https://github.com/servo/rust-url/",
   "home": "",
-  "downloads": 305931718,
+  "downloads": 308671369,
   "rank": 78
  },
  {
@@ -2087,7 +2087,7 @@
   "n_releases": 38,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 1347120961,
+  "deps": 1350791716,
   "topics": [
    "Windows APIs"
   ],
@@ -2097,27 +2097,8 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 305642793,
+  "downloads": 307545522,
   "rank": 79
- },
- {
-  "name": "futures-channel",
-  "slug": "futures-channel",
-  "summary": "Channels for asynchronous communication using futures-rs.",
-  "version": "0.3.34",
-  "released": "2026-08-11",
-  "first_release": "2018-03-05",
-  "n_releases": 39,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.71",
-  "deps": 1126524263,
-  "topics": [],
-  "tags": [],
-  "keywords": [],
-  "repo": "https://github.com/rust-lang/futures-rs",
-  "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 304230607,
-  "rank": 80
  },
  {
   "name": "rustversion",
@@ -2129,7 +2110,7 @@
   "n_releases": 26,
   "license": "MIT OR Apache-2.0",
   "python": "1.31",
-  "deps": 1017518732,
+  "deps": 1021811451,
   "topics": [
    "Build Utils",
    "No dynamic allocation",
@@ -2141,7 +2122,26 @@
   "keywords": [],
   "repo": "https://github.com/dtolnay/rustversion",
   "home": "",
-  "downloads": 304200397,
+  "downloads": 306831200,
+  "rank": 80
+ },
+ {
+  "name": "futures-channel",
+  "slug": "futures-channel",
+  "summary": "Channels for asynchronous communication using futures-rs.",
+  "version": "0.3.34",
+  "released": "2026-08-11",
+  "first_release": "2018-03-05",
+  "n_releases": 39,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.71",
+  "deps": 1130669784,
+  "topics": [],
+  "tags": [],
+  "keywords": [],
+  "repo": "https://github.com/rust-lang/futures-rs",
+  "home": "https://rust-lang.github.io/futures-rs",
+  "downloads": 306667378,
   "rank": 81
  },
  {
@@ -2154,7 +2154,7 @@
   "n_releases": 119,
   "license": "Apache-2.0 OR ISC OR MIT",
   "python": "1.85",
-  "deps": 1172394080,
+  "deps": 1176446768,
   "topics": [
    "Cryptography",
    "Network programming"
@@ -2166,7 +2166,7 @@
   "keywords": [],
   "repo": "https://github.com/rustls/rustls",
   "home": "https://rustls.dev/",
-  "downloads": 303950179,
+  "downloads": 306353641,
   "rank": 82
  },
  {
@@ -2179,7 +2179,7 @@
   "n_releases": 44,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 1164521605,
+  "deps": 1168520068,
   "topics": [
    "Algorithms",
    "Concurrency",
@@ -2199,7 +2199,7 @@
   ],
   "repo": "https://github.com/crossbeam-rs/crossbeam",
   "home": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-utils",
-  "downloads": 303939932,
+  "downloads": 306209610,
   "rank": 83
  },
  {
@@ -2212,7 +2212,7 @@
   "n_releases": 59,
   "license": "MIT OR Apache-2.0",
   "python": "1.95",
-  "deps": 1329198804,
+  "deps": 1333444596,
   "topics": [
    "Concurrency"
   ],
@@ -2228,7 +2228,7 @@
   ],
   "repo": "https://github.com/Amanieu/parking_lot",
   "home": "",
-  "downloads": 303020876,
+  "downloads": 305478955,
   "rank": 84
  },
  {
@@ -2241,7 +2241,7 @@
   "n_releases": 465,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1386944150,
+  "deps": 1390765896,
   "topics": [
    "Command-line interface"
   ],
@@ -2257,7 +2257,7 @@
   ],
   "repo": "https://github.com/clap-rs/clap",
   "home": "",
-  "downloads": 302860561,
+  "downloads": 304838572,
   "rank": 85
  },
  {
@@ -2270,13 +2270,13 @@
   "n_releases": 39,
   "license": "MIT OR Apache-2.0",
   "python": "1.36",
-  "deps": 1126393577,
+  "deps": 1130546643,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 301133513,
+  "downloads": 303608171,
   "rank": 86
  },
  {
@@ -2289,7 +2289,7 @@
   "n_releases": 23,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 1290267739,
+  "deps": 1293899761,
   "topics": [
    "Windows APIs"
   ],
@@ -2299,7 +2299,7 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 300392814,
+  "downloads": 302290620,
   "rank": 87
  },
  {
@@ -2312,7 +2312,7 @@
   "n_releases": 28,
   "license": "MIT OR Apache-2.0",
   "python": "1.95",
-  "deps": 1239956809,
+  "deps": 1244210726,
   "topics": [
    "Concurrency",
    "No standard library"
@@ -2327,7 +2327,7 @@
   ],
   "repo": "https://github.com/Amanieu/parking_lot",
   "home": "",
-  "downloads": 299586342,
+  "downloads": 302084570,
   "rank": 88
  },
  {
@@ -2340,7 +2340,7 @@
   "n_releases": 25,
   "license": "MIT",
   "python": "1.56",
-  "deps": 1324319937,
+  "deps": 1328190190,
   "topics": [
    "Text processing"
   ],
@@ -2356,7 +2356,7 @@
   ],
   "repo": "https://github.com/rapidfuzz/strsim-rs",
   "home": "https://github.com/rapidfuzz/strsim-rs",
-  "downloads": 299340589,
+  "downloads": 301470861,
   "rank": 89
  },
  {
@@ -2369,7 +2369,7 @@
   "n_releases": 37,
   "license": "Unicode-3.0",
   "python": "1.82",
-  "deps": 833786556,
+  "deps": 838107174,
   "topics": [
    "Data structures"
   ],
@@ -2384,7 +2384,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 298397271,
+  "downloads": 301140834,
   "rank": 90
  },
  {
@@ -2397,7 +2397,7 @@
   "n_releases": 35,
   "license": "Unicode-3.0",
   "python": "1.83",
-  "deps": 821582315,
+  "deps": 825869949,
   "topics": [
    "Caching",
    "Data structures",
@@ -2418,7 +2418,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 297118607,
+  "downloads": 299820388,
   "rank": 91
  },
  {
@@ -2431,7 +2431,7 @@
   "n_releases": 25,
   "license": "Unicode-3.0",
   "python": "1.88",
-  "deps": 818268276,
+  "deps": 822550151,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -2448,7 +2448,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 297006765,
+  "downloads": 299697805,
   "rank": 92
  },
  {
@@ -2461,7 +2461,7 @@
   "n_releases": 25,
   "license": "Unicode-3.0",
   "python": "1.82",
-  "deps": 833349170,
+  "deps": 837628328,
   "topics": [
    "Caching",
    "Data structures",
@@ -2481,7 +2481,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 296775122,
+  "downloads": 299431479,
   "rank": 93
  },
  {
@@ -2494,7 +2494,7 @@
   "n_releases": 16,
   "license": "Unicode-3.0",
   "python": "1.88",
-  "deps": 814673187,
+  "deps": 818946839,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -2511,7 +2511,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 295976669,
+  "downloads": 298669690,
   "rank": 94
  },
  {
@@ -2524,7 +2524,7 @@
   "n_releases": 23,
   "license": "Unicode-3.0",
   "python": "1.83",
-  "deps": 815009822,
+  "deps": 819275884,
   "topics": [
    "Caching",
    "Data structures",
@@ -2545,7 +2545,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 295802181,
+  "downloads": 298492972,
   "rank": 95
  },
  {
@@ -2558,7 +2558,7 @@
   "n_releases": 21,
   "license": "Unicode-3.0",
   "python": "1.82",
-  "deps": 823289062,
+  "deps": 827549555,
   "topics": [
    "Caching",
    "Data structures",
@@ -2579,7 +2579,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 295593591,
+  "downloads": 298325521,
   "rank": 96
  },
  {
@@ -2592,7 +2592,7 @@
   "n_releases": 46,
   "license": "MIT",
   "python": "1.65.0",
-  "deps": 1099680802,
+  "deps": 1103966539,
   "topics": [
    "Asynchronous",
    "Debugging",
@@ -2612,7 +2612,7 @@
   ],
   "repo": "https://github.com/tokio-rs/tracing",
   "home": "https://tokio.rs",
-  "downloads": 295292794,
+  "downloads": 297925489,
   "rank": 97
  },
  {
@@ -2625,7 +2625,7 @@
   "n_releases": 38,
   "license": "MIT",
   "python": "1.65.0",
-  "deps": 1109912519,
+  "deps": 1114190088,
   "topics": [
    "Asynchronous",
    "Debugging",
@@ -2643,7 +2643,7 @@
   ],
   "repo": "https://github.com/tokio-rs/tracing",
   "home": "https://tokio.rs",
-  "downloads": 294721684,
+  "downloads": 297338939,
   "rank": 98
  },
  {
@@ -2656,7 +2656,7 @@
   "n_releases": 59,
   "license": "ISC",
   "python": "1.71",
-  "deps": 1028713206,
+  "deps": 1032777466,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -2667,58 +2667,8 @@
   "keywords": [],
   "repo": "https://github.com/rustls/webpki",
   "home": "",
-  "downloads": 293858683,
+  "downloads": 296337159,
   "rank": 99
- },
- {
-  "name": "windows_x86_64_gnu",
-  "slug": "windows-x86-64-gnu",
-  "summary": "Import lib for Windows",
-  "version": "0.53.1",
-  "released": "2025-10-06",
-  "first_release": "2021-10-28",
-  "n_releases": 37,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.60",
-  "deps": 1298018380,
-  "topics": [
-   "Windows APIs"
-  ],
-  "tags": [
-   "Windows APIs"
-  ],
-  "keywords": [],
-  "repo": "https://github.com/microsoft/windows-rs",
-  "home": "",
-  "downloads": 293620461,
-  "rank": 100
- },
- {
-  "name": "scopeguard",
-  "slug": "scopeguard",
-  "summary": "A RAII scope guard that will run a given closure when it goes out of scope,\neven if the code between panics (assuming unwinding panic).\n\nDefines the macros `defer!`, `defer_on_unwind!`, `defer_on_success!` as\nshorthands for guards with one of the implemented strategies.",
-  "version": "1.2.0",
-  "released": "2023-07-17",
-  "first_release": "2015-04-30",
-  "n_releases": 11,
-  "license": "MIT OR Apache-2.0",
-  "python": "Not specified",
-  "deps": 1191899013,
-  "topics": [
-   "No standard library",
-   "Rust patterns"
-  ],
-  "tags": [],
-  "keywords": [
-   "defer",
-   "panic",
-   "scope-guard",
-   "unwind"
-  ],
-  "repo": "https://github.com/bluss/scopeguard",
-  "home": "",
-  "downloads": 293553357,
-  "rank": 101
  },
  {
   "name": "litemap",
@@ -2730,7 +2680,7 @@
   "n_releases": 20,
   "license": "Unicode-3.0",
   "python": "1.82",
-  "deps": 822817692,
+  "deps": 827018710,
   "topics": [
    "data-structures",
    "map"
@@ -2745,8 +2695,35 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 293417274,
-  "rank": 102
+  "downloads": 296040818,
+  "rank": 100
+ },
+ {
+  "name": "scopeguard",
+  "slug": "scopeguard",
+  "summary": "A RAII scope guard that will run a given closure when it goes out of scope,\neven if the code between panics (assuming unwinding panic).\n\nDefines the macros `defer!`, `defer_on_unwind!`, `defer_on_success!` as\nshorthands for guards with one of the implemented strategies.",
+  "version": "1.2.0",
+  "released": "2023-07-17",
+  "first_release": "2015-04-30",
+  "n_releases": 11,
+  "license": "MIT OR Apache-2.0",
+  "python": "Not specified",
+  "deps": 1196018604,
+  "topics": [
+   "No standard library",
+   "Rust patterns"
+  ],
+  "tags": [],
+  "keywords": [
+   "defer",
+   "panic",
+   "scope-guard",
+   "unwind"
+  ],
+  "repo": "https://github.com/bluss/scopeguard",
+  "home": "",
+  "downloads": 296012241,
+  "rank": 101
  },
  {
   "name": "icu_properties_data",
@@ -2758,7 +2735,7 @@
   "n_releases": 18,
   "license": "Unicode-3.0",
   "python": "1.88",
-  "deps": 819251866,
+  "deps": 823473865,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -2775,8 +2752,8 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 292971483,
-  "rank": 103
+  "downloads": 295610367,
+  "rank": 102
  },
  {
   "name": "writeable",
@@ -2788,7 +2765,7 @@
   "n_releases": 17,
   "license": "Unicode-3.0",
   "python": "1.82",
-  "deps": 812587688,
+  "deps": 816773519,
   "topics": [
    "string",
    "write"
@@ -2801,7 +2778,30 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 292886269,
+  "downloads": 295496245,
+  "rank": 103
+ },
+ {
+  "name": "windows_x86_64_gnu",
+  "slug": "windows-x86-64-gnu",
+  "summary": "Import lib for Windows",
+  "version": "0.53.1",
+  "released": "2025-10-06",
+  "first_release": "2021-10-28",
+  "n_releases": 37,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.60",
+  "deps": 1301539459,
+  "topics": [
+   "Windows APIs"
+  ],
+  "tags": [
+   "Windows APIs"
+  ],
+  "keywords": [],
+  "repo": "https://github.com/microsoft/windows-rs",
+  "home": "",
+  "downloads": 295460904,
   "rank": 104
  },
  {
@@ -2814,7 +2814,7 @@
   "n_releases": 26,
   "license": "Unicode-3.0",
   "python": "1.88",
-  "deps": 815591762,
+  "deps": 819809971,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -2831,33 +2831,8 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 292499408,
+  "downloads": 295139021,
   "rank": 105
- },
- {
-  "name": "idna",
-  "slug": "idna",
-  "summary": "IDNA (Internationalizing Domain Names in Applications) and Punycode.",
-  "version": "1.1.0",
-  "released": "2025-08-21",
-  "first_release": "2016-03-27",
-  "n_releases": 18,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.57",
-  "deps": 1203700064,
-  "topics": [
-   "http",
-   "web"
-  ],
-  "tags": [],
-  "keywords": [
-   "http",
-   "web"
-  ],
-  "repo": "https://github.com/servo/rust-url/",
-  "home": "",
-  "downloads": 292474123,
-  "rank": 106
  },
  {
   "name": "displaydoc",
@@ -2869,7 +2844,7 @@
   "n_releases": 16,
   "license": "MIT OR Apache-2.0",
   "python": "1.71.0",
-  "deps": 833349393,
+  "deps": 837573694,
   "topics": [
    "derive",
    "display"
@@ -2881,31 +2856,33 @@
   ],
   "repo": "https://github.com/yaahc/displaydoc",
   "home": "https://github.com/yaahc/displaydoc",
-  "downloads": 292433077,
-  "rank": 107
+  "downloads": 295081753,
+  "rank": 106
  },
  {
-  "name": "windows_aarch64_msvc",
-  "slug": "windows-aarch64-msvc",
-  "summary": "Import lib for Windows",
-  "version": "0.53.1",
-  "released": "2025-10-06",
-  "first_release": "2021-11-05",
-  "n_releases": 35,
+  "name": "idna",
+  "slug": "idna",
+  "summary": "IDNA (Internationalizing Domain Names in Applications) and Punycode.",
+  "version": "1.1.0",
+  "released": "2025-08-21",
+  "first_release": "2016-03-27",
+  "n_releases": 18,
   "license": "MIT OR Apache-2.0",
-  "python": "1.60",
-  "deps": 1289500786,
+  "python": "1.57",
+  "deps": 1207761076,
   "topics": [
-   "Windows APIs"
+   "http",
+   "web"
   ],
-  "tags": [
-   "Windows APIs"
+  "tags": [],
+  "keywords": [
+   "http",
+   "web"
   ],
-  "keywords": [],
-  "repo": "https://github.com/microsoft/windows-rs",
+  "repo": "https://github.com/servo/rust-url/",
   "home": "",
-  "downloads": 291613403,
-  "rank": 108
+  "downloads": 294913869,
+  "rank": 107
  },
  {
   "name": "untrusted",
@@ -2917,26 +2894,26 @@
   "n_releases": 15,
   "license": "ISC",
   "python": "Not specified",
-  "deps": 1016838213,
+  "deps": 1021142711,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/briansmith/untrusted",
   "home": "",
-  "downloads": 291327134,
-  "rank": 109
+  "downloads": 294168554,
+  "rank": 108
  },
  {
-  "name": "windows_i686_msvc",
-  "slug": "windows-i686-msvc",
+  "name": "windows_aarch64_msvc",
+  "slug": "windows-aarch64-msvc",
   "summary": "Import lib for Windows",
   "version": "0.53.1",
   "released": "2025-10-06",
-  "first_release": "2021-10-27",
-  "n_releases": 38,
+  "first_release": "2021-11-05",
+  "n_releases": 35,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 1286801849,
+  "deps": 1292992881,
   "topics": [
    "Windows APIs"
   ],
@@ -2946,8 +2923,8 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 289989299,
-  "rank": 110
+  "downloads": 293435233,
+  "rank": 109
  },
  {
   "name": "icu_normalizer",
@@ -2959,7 +2936,7 @@
   "n_releases": 21,
   "license": "Unicode-3.0",
   "python": "1.88",
-  "deps": 802992869,
+  "deps": 807178275,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -2977,31 +2954,8 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 289891576,
-  "rank": 111
- },
- {
-  "name": "windows_i686_gnu",
-  "slug": "windows-i686-gnu",
-  "summary": "Import lib for Windows",
-  "version": "0.53.1",
-  "released": "2025-10-06",
-  "first_release": "2021-10-28",
-  "n_releases": 37,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.60",
-  "deps": 1284687878,
-  "topics": [
-   "Windows APIs"
-  ],
-  "tags": [
-   "Windows APIs"
-  ],
-  "keywords": [],
-  "repo": "https://github.com/microsoft/windows-rs",
-  "home": "",
-  "downloads": 289849502,
-  "rank": 112
+  "downloads": 292510161,
+  "rank": 110
  },
  {
   "name": "icu_normalizer_data",
@@ -3013,7 +2967,7 @@
   "n_releases": 14,
   "license": "Unicode-3.0",
   "python": "1.88",
-  "deps": 806557540,
+  "deps": 810742427,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -3030,7 +2984,53 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 289772067,
+  "downloads": 292388539,
+  "rank": 111
+ },
+ {
+  "name": "windows_i686_msvc",
+  "slug": "windows-i686-msvc",
+  "summary": "Import lib for Windows",
+  "version": "0.53.1",
+  "released": "2025-10-06",
+  "first_release": "2021-10-27",
+  "n_releases": 38,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.60",
+  "deps": 1290276192,
+  "topics": [
+   "Windows APIs"
+  ],
+  "tags": [
+   "Windows APIs"
+  ],
+  "keywords": [],
+  "repo": "https://github.com/microsoft/windows-rs",
+  "home": "",
+  "downloads": 291799700,
+  "rank": 112
+ },
+ {
+  "name": "windows_i686_gnu",
+  "slug": "windows-i686-gnu",
+  "summary": "Import lib for Windows",
+  "version": "0.53.1",
+  "released": "2025-10-06",
+  "first_release": "2021-10-28",
+  "n_releases": 37,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.60",
+  "deps": 1288160767,
+  "topics": [
+   "Windows APIs"
+  ],
+  "tags": [
+   "Windows APIs"
+  ],
+  "keywords": [],
+  "repo": "https://github.com/microsoft/windows-rs",
+  "home": "",
+  "downloads": 291660275,
   "rank": 113
  },
  {
@@ -3043,13 +3043,13 @@
   "n_releases": 69,
   "license": "MIT",
   "python": "1.88.0",
-  "deps": 966480751,
+  "deps": 970176021,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/TedDriggs/darling",
   "home": "",
-  "downloads": 285499536,
+  "downloads": 287750176,
   "rank": 114
  },
  {
@@ -3062,37 +3062,14 @@
   "n_releases": 69,
   "license": "MIT",
   "python": "1.88.0",
-  "deps": 966259671,
+  "deps": 969954513,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/TedDriggs/darling",
   "home": "",
-  "downloads": 285401656,
+  "downloads": 287651955,
   "rank": 115
- },
- {
-  "name": "windows_aarch64_gnullvm",
-  "slug": "windows-aarch64-gnullvm",
-  "summary": "Import lib for Windows",
-  "version": "0.53.1",
-  "released": "2025-10-06",
-  "first_release": "2022-09-01",
-  "n_releases": 20,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.60",
-  "deps": 1233421751,
-  "topics": [
-   "Windows APIs"
-  ],
-  "tags": [
-   "Windows APIs"
-  ],
-  "keywords": [],
-  "repo": "https://github.com/microsoft/windows-rs",
-  "home": "",
-  "downloads": 285239396,
-  "rank": 116
  },
  {
   "name": "darling_macro",
@@ -3104,37 +3081,14 @@
   "n_releases": 69,
   "license": "MIT",
   "python": "1.88.0",
-  "deps": 966247956,
+  "deps": 969941696,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/TedDriggs/darling",
   "home": "",
-  "downloads": 285220246,
-  "rank": 117
- },
- {
-  "name": "windows_x86_64_gnullvm",
-  "slug": "windows-x86-64-gnullvm",
-  "summary": "Import lib for Windows",
-  "version": "0.53.1",
-  "released": "2025-10-06",
-  "first_release": "2022-09-01",
-  "n_releases": 20,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.60",
-  "deps": 1233294424,
-  "topics": [
-   "Windows APIs"
-  ],
-  "tags": [
-   "Windows APIs"
-  ],
-  "keywords": [],
-  "repo": "https://github.com/microsoft/windows-rs",
-  "home": "",
-  "downloads": 285123623,
-  "rank": 118
+  "downloads": 287470422,
+  "rank": 116
  },
  {
   "name": "zerofrom-derive",
@@ -3146,7 +3100,7 @@
   "n_releases": 9,
   "license": "Unicode-3.0",
   "python": "1.71.1",
-  "deps": 793484629,
+  "deps": 797623415,
   "topics": [
    "Caching",
    "Data structures",
@@ -3166,8 +3120,8 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 284746591,
-  "rank": 119
+  "downloads": 287403077,
+  "rank": 117
  },
  {
   "name": "stable_deref_trait",
@@ -3179,7 +3133,7 @@
   "n_releases": 5,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 896059863,
+  "deps": 900238411,
   "topics": [
    "Memory management",
    "No standard library"
@@ -3190,37 +3144,8 @@
   "keywords": [],
   "repo": "https://github.com/storyyeller/stable_deref_trait",
   "home": "",
-  "downloads": 284677669,
-  "rank": 120
- },
- {
-  "name": "reqwest",
-  "slug": "reqwest",
-  "summary": "higher level HTTP client library",
-  "version": "0.13.5",
-  "released": "2026-09-08",
-  "first_release": "2016-10-16",
-  "n_releases": 126,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.85.0",
-  "deps": 959312444,
-  "topics": [
-   "HTTP client",
-   "WebAssembly"
-  ],
-  "tags": [
-   "HTTP client",
-   "WebAssembly"
-  ],
-  "keywords": [
-   "client",
-   "http",
-   "request"
-  ],
-  "repo": "https://github.com/seanmonstar/reqwest",
-  "home": "",
-  "downloads": 284662301,
-  "rank": 121
+  "downloads": 287285284,
+  "rank": 118
  },
  {
   "name": "url",
@@ -3232,7 +3157,7 @@
   "n_releases": 90,
   "license": "MIT OR Apache-2.0",
   "python": "1.63",
-  "deps": 1116044009,
+  "deps": 1120257174,
   "topics": [
    "Encoding",
    "No standard library",
@@ -3250,7 +3175,82 @@
   ],
   "repo": "https://github.com/servo/rust-url",
   "home": "",
-  "downloads": 284468586,
+  "downloads": 287087937,
+  "rank": 119
+ },
+ {
+  "name": "windows_aarch64_gnullvm",
+  "slug": "windows-aarch64-gnullvm",
+  "summary": "Import lib for Windows",
+  "version": "0.53.1",
+  "released": "2025-10-06",
+  "first_release": "2022-09-01",
+  "n_releases": 20,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.60",
+  "deps": 1236851048,
+  "topics": [
+   "Windows APIs"
+  ],
+  "tags": [
+   "Windows APIs"
+  ],
+  "keywords": [],
+  "repo": "https://github.com/microsoft/windows-rs",
+  "home": "",
+  "downloads": 287038515,
+  "rank": 120
+ },
+ {
+  "name": "reqwest",
+  "slug": "reqwest",
+  "summary": "higher level HTTP client library",
+  "version": "0.13.5",
+  "released": "2026-09-08",
+  "first_release": "2016-10-16",
+  "n_releases": 126,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.85.0",
+  "deps": 963087506,
+  "topics": [
+   "HTTP client",
+   "WebAssembly"
+  ],
+  "tags": [
+   "HTTP client",
+   "WebAssembly"
+  ],
+  "keywords": [
+   "client",
+   "http",
+   "request"
+  ],
+  "repo": "https://github.com/seanmonstar/reqwest",
+  "home": "",
+  "downloads": 286980435,
+  "rank": 121
+ },
+ {
+  "name": "windows_x86_64_gnullvm",
+  "slug": "windows-x86-64-gnullvm",
+  "summary": "Import lib for Windows",
+  "version": "0.53.1",
+  "released": "2025-10-06",
+  "first_release": "2022-09-01",
+  "n_releases": 20,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.60",
+  "deps": 1236723515,
+  "topics": [
+   "Windows APIs"
+  ],
+  "tags": [
+   "Windows APIs"
+  ],
+  "keywords": [],
+  "repo": "https://github.com/microsoft/windows-rs",
+  "home": "",
+  "downloads": 286925707,
   "rank": 122
  },
  {
@@ -3263,7 +3263,7 @@
   "n_releases": 48,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 933775250,
+  "deps": 938073131,
   "topics": [
    "Cryptography",
    "Memory management",
@@ -3283,7 +3283,7 @@
   ],
   "repo": "https://github.com/RustCrypto/utils",
   "home": "",
-  "downloads": 283566735,
+  "downloads": 286349656,
   "rank": 123
  },
  {
@@ -3296,7 +3296,7 @@
   "n_releases": 39,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 1223163414,
+  "deps": 1227166245,
   "topics": [
    "Memory management",
    "No standard library",
@@ -3312,7 +3312,7 @@
   ],
   "repo": "https://github.com/rust-lang-nursery/lazy-static.rs",
   "home": "",
-  "downloads": 283191382,
+  "downloads": 285607525,
   "rank": 124
  },
  {
@@ -3325,13 +3325,13 @@
   "n_releases": 40,
   "license": "MIT OR Apache-2.0",
   "python": "1.36",
-  "deps": 1069994493,
+  "deps": 1073789287,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 283161550,
+  "downloads": 285383230,
   "rank": 125
  },
  {
@@ -3344,7 +3344,7 @@
   "n_releases": 9,
   "license": "Unicode-3.0",
   "python": "1.71.1",
-  "deps": 798892768,
+  "deps": 802964305,
   "topics": [
    "Caching",
    "Data structures",
@@ -3361,7 +3361,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "",
-  "downloads": 281197324,
+  "downloads": 283746259,
   "rank": 126
  },
  {
@@ -3374,7 +3374,7 @@
   "n_releases": 47,
   "license": "MIT OR Apache-2.0",
   "python": "1.63",
-  "deps": 992612007,
+  "deps": 996619473,
   "topics": [
    "build-dependencies"
   ],
@@ -3384,7 +3384,7 @@
   ],
   "repo": "https://github.com/rust-lang/pkg-config-rs",
   "home": "",
-  "downloads": 280733488,
+  "downloads": 283188692,
   "rank": 127
  },
  {
@@ -3397,7 +3397,7 @@
   "n_releases": 7,
   "license": "MIT OR Apache-2.0",
   "python": "1.51",
-  "deps": 1035172179,
+  "deps": 1039436283,
   "topics": [
    "No standard library"
   ],
@@ -3405,7 +3405,7 @@
   "keywords": [],
   "repo": "https://github.com/servo/rust-url",
   "home": "",
-  "downloads": 280133311,
+  "downloads": 282818811,
   "rank": 128
  },
  {
@@ -3418,7 +3418,7 @@
   "n_releases": 104,
   "license": "Apache-2.0 OR MIT",
   "python": "1.89.0",
-  "deps": 1038241281,
+  "deps": 1042100645,
   "topics": [
    "Data structures",
    "No standard library",
@@ -3437,7 +3437,7 @@
   ],
   "repo": "https://github.com/uuid-rs/uuid",
   "home": "",
-  "downloads": 278547328,
+  "downloads": 280818016,
   "rank": 129
  },
  {
@@ -3450,7 +3450,7 @@
   "n_releases": 41,
   "license": "MIT",
   "python": "1.71",
-  "deps": 1024794678,
+  "deps": 1028656846,
   "topics": [
    "Asynchronous"
   ],
@@ -3460,7 +3460,7 @@
   "keywords": [],
   "repo": "https://github.com/tokio-rs/tokio",
   "home": "https://tokio.rs",
-  "downloads": 276368732,
+  "downloads": 278687537,
   "rank": 130
  },
  {
@@ -3473,13 +3473,13 @@
   "n_releases": 65,
   "license": "CDLA-Permissive-2.0",
   "python": "1.71",
-  "deps": 973740998,
+  "deps": 977533665,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rustls/webpki-roots",
   "home": "https://github.com/rustls/webpki-roots",
-  "downloads": 275706244,
+  "downloads": 277941350,
   "rank": 131
  },
  {
@@ -3492,7 +3492,7 @@
   "n_releases": 66,
   "license": "MIT OR Apache-2.0",
   "python": "1.63",
-  "deps": 1042252829,
+  "deps": 1045968666,
   "topics": [
    "filesystem",
    "tempfile"
@@ -3505,7 +3505,7 @@
   ],
   "repo": "https://github.com/Stebalien/tempfile",
   "home": "https://stebalien.com/projects/tempfile-rs/",
-  "downloads": 273443709,
+  "downloads": 275567543,
   "rank": 132
  },
  {
@@ -3518,7 +3518,7 @@
   "n_releases": 7,
   "license": "Apache-2.0 OR MIT",
   "python": "1.86",
-  "deps": 768971018,
+  "deps": 772902020,
   "topics": [
    "Internationalization (i18n)",
    "No standard library"
@@ -3533,7 +3533,7 @@
   ],
   "repo": "https://github.com/hsivonen/idna_adapter",
   "home": "https://docs.rs/crate/idna_adapter/latest",
-  "downloads": 272771342,
+  "downloads": 275231519,
   "rank": 133
  },
  {
@@ -3546,7 +3546,7 @@
   "n_releases": 9,
   "license": "Unicode-3.0",
   "python": "1.88",
-  "deps": 625581558,
+  "deps": 629600893,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -3564,8 +3564,35 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 271476457,
+  "downloads": 274063442,
   "rank": 134
+ },
+ {
+  "name": "schemars",
+  "slug": "schemars",
+  "summary": "Generate JSON Schemas from Rust code",
+  "version": "1.2.3",
+  "released": "2026-10-12",
+  "first_release": "2019-08-08",
+  "n_releases": 98,
+  "license": "MIT",
+  "python": "1.74",
+  "deps": 699074687,
+  "topics": [
+   "Encoding",
+   "No standard library"
+  ],
+  "tags": [
+   "Encoding"
+  ],
+  "keywords": [
+   "json-schema",
+   "serde"
+  ],
+  "repo": "https://github.com/GREsau/schemars",
+  "home": "https://graham.cool/schemars/",
+  "downloads": 272408724,
+  "rank": 135
  },
  {
   "name": "clap_lex",
@@ -3577,7 +3604,7 @@
   "n_releases": 29,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 1100834658,
+  "deps": 1104338484,
   "topics": [
    "Command-line interface"
   ],
@@ -3593,34 +3620,7 @@
   ],
   "repo": "https://github.com/clap-rs/clap",
   "home": "",
-  "downloads": 270334642,
-  "rank": 135
- },
- {
-  "name": "schemars",
-  "slug": "schemars",
-  "summary": "Generate JSON Schemas from Rust code",
-  "version": "1.2.3",
-  "released": "2026-10-12",
-  "first_release": "2019-08-08",
-  "n_releases": 98,
-  "license": "MIT",
-  "python": "1.74",
-  "deps": 695352521,
-  "topics": [
-   "Encoding",
-   "No standard library"
-  ],
-  "tags": [
-   "Encoding"
-  ],
-  "keywords": [
-   "json-schema",
-   "serde"
-  ],
-  "repo": "https://github.com/GREsau/schemars",
-  "home": "https://graham.cool/schemars/",
-  "downloads": 270078775,
+  "downloads": 272269753,
   "rank": 136
  },
  {
@@ -3633,7 +3633,7 @@
   "n_releases": 19,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 801436366,
+  "deps": 805293483,
   "topics": [
    "Configuration",
    "Encoding",
@@ -3652,7 +3652,7 @@
   ],
   "repo": "https://github.com/toml-rs/toml",
   "home": "",
-  "downloads": 269811383,
+  "downloads": 272210484,
   "rank": 137
  },
  {
@@ -3665,7 +3665,7 @@
   "n_releases": 10,
   "license": "Unicode-3.0",
   "python": "1.82",
-  "deps": 627935575,
+  "deps": 631875398,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -3684,7 +3684,7 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 269184329,
+  "downloads": 271698132,
   "rank": 138
  },
  {
@@ -3697,7 +3697,7 @@
   "n_releases": 81,
   "license": "MIT",
   "python": "1.69",
-  "deps": 1024832276,
+  "deps": 1028484497,
   "topics": [
    "Unix APIs"
   ],
@@ -3707,7 +3707,7 @@
   "keywords": [],
   "repo": "https://github.com/nix-rust/nix",
   "home": "",
-  "downloads": 269069099,
+  "downloads": 271285662,
   "rank": 139
  },
  {
@@ -3720,7 +3720,7 @@
   "n_releases": 6,
   "license": "Unicode-3.0",
   "python": "1.82",
-  "deps": 624017101,
+  "deps": 627957445,
   "topics": [
    "Embedded development",
    "Internationalization (i18n)",
@@ -3737,36 +3737,8 @@
   ],
   "repo": "https://github.com/unicode-org/icu4x",
   "home": "https://icu4x.unicode.org",
-  "downloads": 268208819,
+  "downloads": 270725933,
   "rank": 140
- },
- {
-  "name": "ppv-lite86",
-  "slug": "ppv-lite86",
-  "summary": "Cross-platform cryptography-oriented low-level SIMD library.",
-  "version": "0.2.21",
-  "released": "2025-03-09",
-  "first_release": "2019-02-01",
-  "n_releases": 24,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.61",
-  "deps": 1116819528,
-  "topics": [
-   "Cryptography",
-   "No standard library"
-  ],
-  "tags": [
-   "Cryptography"
-  ],
-  "keywords": [
-   "crypto",
-   "simd",
-   "x86"
-  ],
-  "repo": "https://github.com/cryptocorrosion/cryptocorrosion",
-  "home": "",
-  "downloads": 267415632,
-  "rank": 141
  },
  {
   "name": "const-oid",
@@ -3778,7 +3750,7 @@
   "n_releases": 41,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 689307584,
+  "deps": 693590454,
   "topics": [
    "Cryptography",
    "Data structures",
@@ -3800,8 +3772,8 @@
   ],
   "repo": "https://github.com/RustCrypto/formats",
   "home": "https://github.com/RustCrypto/formats/tree/master/const-oid",
-  "downloads": 267377477,
-  "rank": 142
+  "downloads": 270460647,
+  "rank": 141
  },
  {
   "name": "crc32fast",
@@ -3813,7 +3785,7 @@
   "n_releases": 24,
   "license": "MIT OR Apache-2.0",
   "python": "1.63",
-  "deps": 916545699,
+  "deps": 920506645,
   "topics": [
    "Algorithms",
    "No standard library"
@@ -3830,7 +3802,35 @@
   ],
   "repo": "https://github.com/srijs/rust-crc32fast",
   "home": "",
-  "downloads": 267334925,
+  "downloads": 269865112,
+  "rank": 142
+ },
+ {
+  "name": "ppv-lite86",
+  "slug": "ppv-lite86",
+  "summary": "Cross-platform cryptography-oriented low-level SIMD library.",
+  "version": "0.2.21",
+  "released": "2025-03-09",
+  "first_release": "2019-02-01",
+  "n_releases": 24,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.61",
+  "deps": 1120389715,
+  "topics": [
+   "Cryptography",
+   "No standard library"
+  ],
+  "tags": [
+   "Cryptography"
+  ],
+  "keywords": [
+   "crypto",
+   "simd",
+   "x86"
+  ],
+  "repo": "https://github.com/cryptocorrosion/cryptocorrosion",
+  "home": "",
+  "downloads": 269459690,
   "rank": 143
  },
  {
@@ -3843,7 +3843,7 @@
   "n_releases": 110,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 974354077,
+  "deps": 977822133,
   "topics": [
    "Command-line interface"
   ],
@@ -3859,7 +3859,7 @@
   ],
   "repo": "https://github.com/clap-rs/clap",
   "home": "",
-  "downloads": 267152804,
+  "downloads": 269047996,
   "rank": 144
  },
  {
@@ -3872,7 +3872,7 @@
   "n_releases": 43,
   "license": "Zlib OR Apache-2.0 OR MIT",
   "python": "Not specified",
-  "deps": 947985918,
+  "deps": 951742522,
   "topics": [
    "Data structures",
    "No standard library"
@@ -3885,7 +3885,7 @@
   ],
   "repo": "https://github.com/Lokathor/tinyvec",
   "home": "",
-  "downloads": 266548471,
+  "downloads": 268835309,
   "rank": 145
  },
  {
@@ -3898,13 +3898,13 @@
   "n_releases": 35,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 1007025630,
+  "deps": 1010629200,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 266409279,
+  "downloads": 268531779,
   "rank": 146
  },
  {
@@ -3917,7 +3917,7 @@
   "n_releases": 72,
   "license": "MIT",
   "python": "1.85",
-  "deps": 815552933,
+  "deps": 819271796,
   "topics": [
    "Data structures"
   ],
@@ -3927,7 +3927,7 @@
   "keywords": [],
   "repo": "https://github.com/rust-phf/rust-phf",
   "home": "",
-  "downloads": 265157125,
+  "downloads": 267517839,
   "rank": 147
  },
  {
@@ -3940,7 +3940,7 @@
   "n_releases": 135,
   "license": "MIT OR Apache-2.0",
   "python": "1.88.0",
-  "deps": 1121847563,
+  "deps": 1125424263,
   "topics": [
    "Date and time",
    "No standard library",
@@ -3960,7 +3960,7 @@
   ],
   "repo": "https://github.com/time-rs/time",
   "home": "https://time-rs.github.io",
-  "downloads": 264332133,
+  "downloads": 266378509,
   "rank": 148
  },
  {
@@ -3973,7 +3973,7 @@
   "n_releases": 31,
   "license": "MIT OR Apache-2.0",
   "python": "1.66.0",
-  "deps": 956257748,
+  "deps": 959674309,
   "topics": [
    "Command-line interface"
   ],
@@ -3987,39 +3987,8 @@
   ],
   "repo": "https://github.com/rust-cli/anstyle.git",
   "home": "",
-  "downloads": 261766714,
+  "downloads": 263647201,
   "rank": 149
- },
- {
-  "name": "tower",
-  "slug": "tower",
-  "summary": "Tower is a library of modular and reusable components for building robust\nclients and servers.",
-  "version": "0.5.3",
-  "released": "2026-01-12",
-  "first_release": "2016-12-23",
-  "n_releases": 26,
-  "license": "MIT",
-  "python": "1.64.0",
-  "deps": 884384070,
-  "topics": [
-   "Asynchronous",
-   "Network programming"
-  ],
-  "tags": [
-   "Asynchronous",
-   "Network programming"
-  ],
-  "keywords": [
-   "async",
-   "futures",
-   "io",
-   "non-blocking",
-   "service"
-  ],
-  "repo": "https://github.com/tower-rs/tower",
-  "home": "https://github.com/tower-rs/tower",
-  "downloads": 261032992,
-  "rank": 150
  },
  {
   "name": "utf8_iter",
@@ -4031,7 +4000,7 @@
   "n_releases": 6,
   "license": "Apache-2.0 OR MIT",
   "python": "1.83",
-  "deps": 728728915,
+  "deps": 732707738,
   "topics": [
    "Encoding",
    "Internationalization (i18n)",
@@ -4050,35 +4019,39 @@
   ],
   "repo": "https://github.com/hsivonen/utf8_iter",
   "home": "https://docs.rs/utf8_iter/",
-  "downloads": 261002178,
-  "rank": 151
+  "downloads": 263624336,
+  "rank": 150
  },
  {
-  "name": "tokio-rustls",
-  "slug": "tokio-rustls",
-  "summary": "Asynchronous TLS/SSL streams for Tokio using Rustls.",
-  "version": "0.26.6",
-  "released": "2026-09-28",
-  "first_release": "2017-02-22",
-  "n_releases": 80,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.71",
-  "deps": 987363175,
+  "name": "tower",
+  "slug": "tower",
+  "summary": "Tower is a library of modular and reusable components for building robust\nclients and servers.",
+  "version": "0.5.3",
+  "released": "2026-01-12",
+  "first_release": "2016-12-23",
+  "n_releases": 26,
+  "license": "MIT",
+  "python": "1.64.0",
+  "deps": 888037287,
   "topics": [
    "Asynchronous",
-   "Cryptography",
    "Network programming"
   ],
   "tags": [
    "Asynchronous",
-   "Cryptography",
    "Network programming"
   ],
-  "keywords": [],
-  "repo": "https://github.com/rustls/tokio-rustls",
-  "home": "https://github.com/rustls/tokio-rustls",
-  "downloads": 260108471,
-  "rank": 152
+  "keywords": [
+   "async",
+   "futures",
+   "io",
+   "non-blocking",
+   "service"
+  ],
+  "repo": "https://github.com/tower-rs/tower",
+  "home": "https://github.com/tower-rs/tower",
+  "downloads": 263306682,
+  "rank": 151
  },
  {
   "name": "cfg_aliases",
@@ -4090,7 +4063,7 @@
   "n_releases": 7,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 722990046,
+  "deps": 726744696,
   "topics": [
    "Build Utils",
    "Development tools"
@@ -4107,7 +4080,34 @@
   ],
   "repo": "https://github.com/katharostech/cfg_aliases",
   "home": "https://github.com/katharostech/cfg_aliases",
-  "downloads": 259869350,
+  "downloads": 262182627,
+  "rank": 152
+ },
+ {
+  "name": "tokio-rustls",
+  "slug": "tokio-rustls",
+  "summary": "Asynchronous TLS/SSL streams for Tokio using Rustls.",
+  "version": "0.26.6",
+  "released": "2026-09-28",
+  "first_release": "2017-02-22",
+  "n_releases": 80,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.71",
+  "deps": 990778231,
+  "topics": [
+   "Asynchronous",
+   "Cryptography",
+   "Network programming"
+  ],
+  "tags": [
+   "Asynchronous",
+   "Cryptography",
+   "Network programming"
+  ],
+  "keywords": [],
+  "repo": "https://github.com/rustls/tokio-rustls",
+  "home": "https://github.com/rustls/tokio-rustls",
+  "downloads": 262179338,
   "rank": 153
  },
  {
@@ -4120,7 +4120,7 @@
   "n_releases": 46,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 939760769,
+  "deps": 943612381,
   "topics": [
    "Network programming",
    "No standard library",
@@ -4138,34 +4138,36 @@
   ],
   "repo": "https://github.com/seanmonstar/httparse",
   "home": "",
-  "downloads": 258591843,
+  "downloads": 261069825,
   "rank": 154
  },
  {
-  "name": "chrono",
-  "slug": "chrono",
-  "summary": "Date and time library for Rust",
-  "version": "0.4.45",
-  "released": "2026-06-04",
-  "first_release": "2014-11-20",
-  "n_releases": 95,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.62.0",
-  "deps": 1023787885,
+  "name": "subtle",
+  "slug": "subtle",
+  "summary": "Pure-Rust traits and utilities for constant-time cryptographic implementations.",
+  "version": "2.6.1",
+  "released": "2024-06-24",
+  "first_release": "2017-05-31",
+  "n_releases": 29,
+  "license": "BSD-3-Clause",
+  "python": "Not specified",
+  "deps": 923538069,
   "topics": [
-   "Date and time"
+   "Cryptography",
+   "No standard library"
   ],
   "tags": [
-   "Date and time"
+   "Cryptography"
   ],
   "keywords": [
-   "calendar",
-   "date",
-   "time"
+   "constant-time",
+   "crypto",
+   "cryptography",
+   "utilities"
   ],
-  "repo": "https://github.com/chronotope/chrono",
-  "home": "https://github.com/chronotope/chrono",
-  "downloads": 257877808,
+  "repo": "https://github.com/dalek-cryptography/subtle",
+  "home": "https://dalek.rs/",
+  "downloads": 260021537,
   "rank": 155
  },
  {
@@ -4178,7 +4180,7 @@
   "n_releases": 32,
   "license": "MIT",
   "python": "1.65.0",
-  "deps": 962447063,
+  "deps": 966085813,
   "topics": [
    "Asynchronous",
    "Debugging",
@@ -4198,36 +4200,34 @@
   ],
   "repo": "https://github.com/tokio-rs/tracing",
   "home": "https://tokio.rs",
-  "downloads": 257788792,
+  "downloads": 259997193,
   "rank": 156
  },
  {
-  "name": "subtle",
-  "slug": "subtle",
-  "summary": "Pure-Rust traits and utilities for constant-time cryptographic implementations.",
-  "version": "2.6.1",
-  "released": "2024-06-24",
-  "first_release": "2017-05-31",
-  "n_releases": 29,
-  "license": "BSD-3-Clause",
-  "python": "Not specified",
-  "deps": 919703378,
+  "name": "chrono",
+  "slug": "chrono",
+  "summary": "Date and time library for Rust",
+  "version": "0.4.45",
+  "released": "2026-06-04",
+  "first_release": "2014-11-20",
+  "n_releases": 95,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.62.0",
+  "deps": 1027297126,
   "topics": [
-   "Cryptography",
-   "No standard library"
+   "Date and time"
   ],
   "tags": [
-   "Cryptography"
+   "Date and time"
   ],
   "keywords": [
-   "constant-time",
-   "crypto",
-   "cryptography",
-   "utilities"
+   "calendar",
+   "date",
+   "time"
   ],
-  "repo": "https://github.com/dalek-cryptography/subtle",
-  "home": "https://dalek.rs/",
-  "downloads": 257565289,
+  "repo": "https://github.com/chronotope/chrono",
+  "home": "https://github.com/chronotope/chrono",
+  "downloads": 259926300,
   "rank": 157
  },
  {
@@ -4240,7 +4240,7 @@
   "n_releases": 39,
   "license": "MIT",
   "python": "1.85",
-  "deps": 997816413,
+  "deps": 1001420711,
   "topics": [
    "Asynchronous"
   ],
@@ -4250,7 +4250,7 @@
   "keywords": [],
   "repo": "https://github.com/tokio-rs/tokio",
   "home": "https://tokio.rs",
-  "downloads": 257170974,
+  "downloads": 259379772,
   "rank": 158
  },
  {
@@ -4263,7 +4263,7 @@
   "n_releases": 72,
   "license": "MIT",
   "python": "1.85",
-  "deps": 762275486,
+  "deps": 765863822,
   "topics": [
    "Data structures",
    "No standard library"
@@ -4274,7 +4274,7 @@
   "keywords": [],
   "repo": "https://github.com/rust-phf/rust-phf",
   "home": "",
-  "downloads": 256683195,
+  "downloads": 258965458,
   "rank": 159
  },
  {
@@ -4287,7 +4287,7 @@
   "n_releases": 38,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 800323748,
+  "deps": 803950493,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -4303,7 +4303,7 @@
   ],
   "repo": "https://github.com/RustCrypto/MACs",
   "home": "",
-  "downloads": 254769022,
+  "downloads": 257199924,
   "rank": 160
  },
  {
@@ -4316,7 +4316,7 @@
   "n_releases": 79,
   "license": "MIT OR Apache-2.0",
   "python": "1.67.0",
-  "deps": 896278417,
+  "deps": 899970729,
   "topics": [
    "API bindings",
    "Compression"
@@ -4333,7 +4333,7 @@
   ],
   "repo": "https://github.com/rust-lang/flate2-rs",
   "home": "https://github.com/rust-lang/flate2-rs",
-  "downloads": 253018472,
+  "downloads": 255296252,
   "rank": 161
  },
  {
@@ -4346,7 +4346,7 @@
   "n_releases": 33,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 726277318,
+  "deps": 730030549,
   "topics": [
    "Cryptography",
    "Data structures",
@@ -4360,7 +4360,7 @@
   "keywords": [],
   "repo": "https://github.com/rustls/pki-types",
   "home": "https://github.com/rustls/pki-types",
-  "downloads": 252729314,
+  "downloads": 255125825,
   "rank": 162
  },
  {
@@ -4373,7 +4373,7 @@
   "n_releases": 98,
   "license": "MIT",
   "python": "1.65.0",
-  "deps": 937244316,
+  "deps": 940774855,
   "topics": [
    "Parsing tools"
   ],
@@ -4389,7 +4389,7 @@
   ],
   "repo": "https://github.com/rust-bakery/nom",
   "home": "",
-  "downloads": 252479388,
+  "downloads": 254695470,
   "rank": 163
  },
  {
@@ -4402,7 +4402,7 @@
   "n_releases": 17,
   "license": "MIT OR Apache-2.0",
   "python": "1.26",
-  "deps": 945386290,
+  "deps": 948918123,
   "topics": [
    "signal",
    "unix"
@@ -4415,7 +4415,7 @@
   ],
   "repo": "https://github.com/vorner/signal-hook",
   "home": "",
-  "downloads": 251331493,
+  "downloads": 253476241,
   "rank": 164
  },
  {
@@ -4428,13 +4428,13 @@
   "n_releases": 8,
   "license": "Apache-2.0 / MIT",
   "python": "Not specified",
-  "deps": 1006511165,
+  "deps": 1009964094,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/servo/rust-fnv",
   "home": "",
-  "downloads": 248229066,
+  "downloads": 250279537,
   "rank": 165
  },
  {
@@ -4447,7 +4447,7 @@
   "n_releases": 133,
   "license": "Apache-2.0 AND ISC",
   "python": "1.66.0",
-  "deps": 947877452,
+  "deps": 951499533,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -4464,7 +4464,7 @@
   ],
   "repo": "https://github.com/briansmith/ring",
   "home": "",
-  "downloads": 247687815,
+  "downloads": 249987767,
   "rank": 166
  },
  {
@@ -4477,14 +4477,39 @@
   "n_releases": 164,
   "license": "BSD-2-Clause OR Apache-2.0 OR MIT",
   "python": "Not specified",
-  "deps": 809932985,
+  "deps": 813255063,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/google/zerocopy",
   "home": "",
-  "downloads": 246810775,
+  "downloads": 248752535,
   "rank": 167
+ },
+ {
+  "name": "rustc_version",
+  "slug": "rustc-version",
+  "summary": "A library for querying the version of a installed rustc compiler",
+  "version": "0.4.1",
+  "released": "2024-08-28",
+  "first_release": "2015-08-24",
+  "n_releases": 18,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.32",
+  "deps": 954662482,
+  "topics": [
+   "rustc",
+   "version"
+  ],
+  "tags": [],
+  "keywords": [
+   "rustc",
+   "version"
+  ],
+  "repo": "https://github.com/djc/rustc-version-rs",
+  "home": "",
+  "downloads": 248003357,
+  "rank": 168
  },
  {
   "name": "r-efi",
@@ -4496,7 +4521,7 @@
   "n_releases": 23,
   "license": "MIT OR Apache-2.0 OR LGPL-2.1-or-later",
   "python": "1.68",
-  "deps": 551770808,
+  "deps": 555178801,
   "topics": [
    "Embedded development",
    "Hardware support",
@@ -4515,32 +4540,7 @@
   ],
   "repo": "https://github.com/r-efi/r-efi",
   "home": "https://github.com/r-efi/r-efi/wiki",
-  "downloads": 245763129,
-  "rank": 168
- },
- {
-  "name": "rustc_version",
-  "slug": "rustc-version",
-  "summary": "A library for querying the version of a installed rustc compiler",
-  "version": "0.4.1",
-  "released": "2024-08-28",
-  "first_release": "2015-08-24",
-  "n_releases": 18,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.32",
-  "deps": 951135944,
-  "topics": [
-   "rustc",
-   "version"
-  ],
-  "tags": [],
-  "keywords": [
-   "rustc",
-   "version"
-  ],
-  "repo": "https://github.com/djc/rustc-version-rs",
-  "home": "",
-  "downloads": 245757676,
+  "downloads": 247980058,
   "rank": 169
  },
  {
@@ -4553,7 +4553,7 @@
   "n_releases": 20,
   "license": "MIT OR Apache-2.0",
   "python": "1.66",
-  "deps": 1010504460,
+  "deps": 1013904473,
   "topics": [
    "Command-line interface",
    "Internationalization (i18n)",
@@ -4572,7 +4572,7 @@
   ],
   "repo": "https://github.com/unicode-rs/unicode-width",
   "home": "https://github.com/unicode-rs/unicode-width",
-  "downloads": 245650686,
+  "downloads": 247626253,
   "rank": 170
  },
  {
@@ -4585,7 +4585,7 @@
   "n_releases": 35,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 726297160,
+  "deps": 729886263,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -4601,7 +4601,7 @@
   ],
   "repo": "https://github.com/RustCrypto/hashes",
   "home": "",
-  "downloads": 244792447,
+  "downloads": 247166910,
   "rank": 171
  },
  {
@@ -4614,13 +4614,13 @@
   "n_releases": 54,
   "license": "Apache-2.0 OR ISC OR MIT",
   "python": "1.85",
-  "deps": 845684411,
+  "deps": 848832919,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rustls/hyper-rustls",
   "home": "https://github.com/rustls/hyper-rustls",
-  "downloads": 243275055,
+  "downloads": 245194215,
   "rank": 172
  },
  {
@@ -4633,13 +4633,13 @@
   "n_releases": 39,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 945868980,
+  "deps": 949067018,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 242790516,
+  "downloads": 244637645,
   "rank": 173
  },
  {
@@ -4652,7 +4652,7 @@
   "n_releases": 6,
   "license": "Apache-2.0",
   "python": "Not specified",
-  "deps": 845977941,
+  "deps": 849423845,
   "topics": [
    "Concurrency"
   ],
@@ -4664,7 +4664,7 @@
   ],
   "repo": "https://github.com/Actyx/sync_wrapper",
   "home": "https://docs.rs/sync_wrapper",
-  "downloads": 242147003,
+  "downloads": 244332720,
   "rank": 174
  },
  {
@@ -4677,7 +4677,7 @@
   "n_releases": 89,
   "license": "MIT",
   "python": "1.63",
-  "deps": 1017101065,
+  "deps": 1020190172,
   "topics": [
    "Asynchronous",
    "Network programming",
@@ -4695,7 +4695,7 @@
   ],
   "repo": "https://github.com/hyperium/h2",
   "home": "",
-  "downloads": 242083840,
+  "downloads": 243869173,
   "rank": 175
  },
  {
@@ -4708,7 +4708,7 @@
   "n_releases": 11,
   "license": "MIT OR Apache-2.0",
   "python": "1.88.0",
-  "deps": 853807405,
+  "deps": 857182782,
   "topics": [
    "Date and time"
   ],
@@ -4723,7 +4723,7 @@
   ],
   "repo": "https://github.com/time-rs/time",
   "home": "",
-  "downloads": 241527601,
+  "downloads": 243514621,
   "rank": 176
  },
  {
@@ -4736,7 +4736,7 @@
   "n_releases": 39,
   "license": "MIT",
   "python": "1.65",
-  "deps": 660950913,
+  "deps": 664265579,
   "topics": [
    "Asynchronous",
    "Network programming",
@@ -4756,7 +4756,7 @@
   ],
   "repo": "https://github.com/tower-rs/tower-http",
   "home": "https://github.com/tower-rs/tower-http",
-  "downloads": 240144973,
+  "downloads": 242253916,
   "rank": 177
  },
  {
@@ -4769,7 +4769,7 @@
   "n_releases": 95,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 960617552,
+  "deps": 963739583,
   "topics": [
    "Command-line interface",
    "Procedural macro helpers"
@@ -4787,7 +4787,7 @@
   ],
   "repo": "https://github.com/clap-rs/clap",
   "home": "",
-  "downloads": 239960882,
+  "downloads": 241659019,
   "rank": 178
  },
  {
@@ -4800,7 +4800,7 @@
   "n_releases": 16,
   "license": "MIT OR Apache-2.0",
   "python": "1.31",
-  "deps": 887545435,
+  "deps": 890976573,
   "topics": [
    "Algorithms",
    "No standard library",
@@ -4816,7 +4816,7 @@
   ],
   "repo": "https://github.com/rust-num/num-integer",
   "home": "https://github.com/rust-num/num-integer",
-  "downloads": 237948850,
+  "downloads": 240111986,
   "rank": 179
  },
  {
@@ -4829,7 +4829,7 @@
   "n_releases": 35,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 791601663,
+  "deps": 795146870,
   "topics": [
    "Algorithms",
    "Data structures",
@@ -4847,7 +4847,7 @@
   ],
   "repo": "https://github.com/rust-num/num-bigint",
   "home": "https://github.com/rust-num/num-bigint",
-  "downloads": 237677616,
+  "downloads": 240049901,
   "rank": 180
  },
  {
@@ -4860,7 +4860,7 @@
   "n_releases": 32,
   "license": "MIT OR Apache-2.0",
   "python": "1.66.0",
-  "deps": 880059807,
+  "deps": 883101484,
   "topics": [
    "Command-line interface"
   ],
@@ -4876,7 +4876,7 @@
   ],
   "repo": "https://github.com/rust-cli/anstyle.git",
   "home": "",
-  "downloads": 236786168,
+  "downloads": 238428618,
   "rank": 181
  },
  {
@@ -4889,7 +4889,7 @@
   "n_releases": 4,
   "license": "MIT OR Apache-2.0",
   "python": "1.57.0",
-  "deps": 752496089,
+  "deps": 755816184,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -4905,36 +4905,8 @@
   ],
   "repo": "https://github.com/jhpratt/num-conv",
   "home": "",
-  "downloads": 236297622,
+  "downloads": 238292703,
   "rank": 182
- },
- {
-  "name": "anstyle-parse",
-  "slug": "anstyle-parse",
-  "summary": "Parse ANSI Style Escapes",
-  "version": "1.0.0",
-  "released": "2026-02-11",
-  "first_release": "2023-03-08",
-  "n_releases": 12,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.66.0",
-  "deps": 864753580,
-  "topics": [
-   "Command-line interface"
-  ],
-  "tags": [
-   "Command-line interface"
-  ],
-  "keywords": [
-   "ansi",
-   "color",
-   "terminal",
-   "vte"
-  ],
-  "repo": "https://github.com/rust-cli/anstyle.git",
-  "home": "",
-  "downloads": 235266527,
-  "rank": 183
  },
  {
   "name": "adler2",
@@ -4946,7 +4918,7 @@
   "n_releases": 2,
   "license": "0BSD OR MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 718934754,
+  "deps": 722421984,
   "topics": [
    "Algorithms"
   ],
@@ -4962,62 +4934,8 @@
   ],
   "repo": "https://github.com/oyvindln/adler2",
   "home": "",
-  "downloads": 235170473,
-  "rank": 184
- },
- {
-  "name": "time-macros",
-  "slug": "time-macros",
-  "summary": "Procedural macros for the time crate.\n    This crate is an implementation detail and should not be relied upon directly.",
-  "version": "0.2.32",
-  "released": "2026-07-20",
-  "first_release": "2019-12-02",
-  "n_releases": 38,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.88.0",
-  "deps": 885485817,
-  "topics": [
-   "Date and time"
-  ],
-  "tags": [
-   "Date and time"
-  ],
-  "keywords": [
-   "calendar",
-   "date",
-   "duration",
-   "time"
-  ],
-  "repo": "https://github.com/time-rs/time",
-  "home": "",
-  "downloads": 235167200,
-  "rank": 185
- },
- {
-  "name": "deranged",
-  "slug": "deranged",
-  "summary": "Ranged integers",
-  "version": "0.5.9",
-  "released": "2026-10-13",
-  "first_release": "2020-12-10",
-  "n_releases": 34,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.85.0",
-  "deps": 800655605,
-  "topics": [
-   "integer",
-   "range"
-  ],
-  "tags": [],
-  "keywords": [
-   "int",
-   "integer",
-   "range"
-  ],
-  "repo": "https://github.com/jhpratt/deranged",
-  "home": "",
-  "downloads": 235099400,
-  "rank": 186
+  "downloads": 237378188,
+  "rank": 183
  },
  {
   "name": "hyper-util",
@@ -5029,7 +4947,7 @@
   "n_releases": 23,
   "license": "MIT",
   "python": "1.85",
-  "deps": 676958568,
+  "deps": 680418411,
   "topics": [
    "HTTP client",
    "HTTP server",
@@ -5047,7 +4965,89 @@
   ],
   "repo": "https://github.com/hyperium/hyper-util",
   "home": "https://hyper.rs",
-  "downloads": 234960219,
+  "downloads": 237211054,
+  "rank": 184
+ },
+ {
+  "name": "deranged",
+  "slug": "deranged",
+  "summary": "Ranged integers",
+  "version": "0.5.9",
+  "released": "2026-10-13",
+  "first_release": "2020-12-10",
+  "n_releases": 34,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.85.0",
+  "deps": 804023519,
+  "topics": [
+   "integer",
+   "range"
+  ],
+  "tags": [],
+  "keywords": [
+   "int",
+   "integer",
+   "range"
+  ],
+  "repo": "https://github.com/jhpratt/deranged",
+  "home": "",
+  "downloads": 237154887,
+  "rank": 185
+ },
+ {
+  "name": "time-macros",
+  "slug": "time-macros",
+  "summary": "Procedural macros for the time crate.\n    This crate is an implementation detail and should not be relied upon directly.",
+  "version": "0.2.32",
+  "released": "2026-07-20",
+  "first_release": "2019-12-02",
+  "n_releases": 38,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.88.0",
+  "deps": 888717365,
+  "topics": [
+   "Date and time"
+  ],
+  "tags": [
+   "Date and time"
+  ],
+  "keywords": [
+   "calendar",
+   "date",
+   "duration",
+   "time"
+  ],
+  "repo": "https://github.com/time-rs/time",
+  "home": "",
+  "downloads": 237071896,
+  "rank": 186
+ },
+ {
+  "name": "anstyle-parse",
+  "slug": "anstyle-parse",
+  "summary": "Parse ANSI Style Escapes",
+  "version": "1.0.0",
+  "released": "2026-02-11",
+  "first_release": "2023-03-08",
+  "n_releases": 12,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.66.0",
+  "deps": 867778173,
+  "topics": [
+   "Command-line interface"
+  ],
+  "tags": [
+   "Command-line interface"
+  ],
+  "keywords": [
+   "ansi",
+   "color",
+   "terminal",
+   "vte"
+  ],
+  "repo": "https://github.com/rust-cli/anstyle.git",
+  "home": "",
+  "downloads": 236908001,
   "rank": 187
  },
  {
@@ -5060,7 +5060,7 @@
   "n_releases": 9,
   "license": "MIT",
   "python": "1.61",
-  "deps": 660602969,
+  "deps": 664045109,
   "topics": [
    "Web programming"
   ],
@@ -5072,7 +5072,7 @@
   ],
   "repo": "https://github.com/hyperium/http-body",
   "home": "",
-  "downloads": 234367646,
+  "downloads": 236601857,
   "rank": 188
  },
  {
@@ -5085,7 +5085,7 @@
   "n_releases": 5,
   "license": "Apache-2.0 OR MIT",
   "python": "1.36",
-  "deps": 671115772,
+  "deps": 674611155,
   "topics": [
    "Asynchronous",
    "Concurrency"
@@ -5103,7 +5103,7 @@
   ],
   "repo": "https://github.com/smol-rs/atomic-waker",
   "home": "",
-  "downloads": 233719902,
+  "downloads": 236031772,
   "rank": 189
  },
  {
@@ -5116,7 +5116,7 @@
   "n_releases": 45,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 420083399,
+  "deps": 423705438,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -5133,7 +5133,7 @@
   ],
   "repo": "https://github.com/RustCrypto/stream-ciphers",
   "home": "",
-  "downloads": 232919772,
+  "downloads": 235487556,
   "rank": 190
  },
  {
@@ -5146,7 +5146,7 @@
   "n_releases": 9,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 834644465,
+  "deps": 838047259,
   "topics": [
    "Asynchronous",
    "Network programming"
@@ -5158,7 +5158,7 @@
   "keywords": [],
   "repo": "https://github.com/tower-rs/tower",
   "home": "https://github.com/tower-rs/tower",
-  "downloads": 232538936,
+  "downloads": 234718786,
   "rank": 191
  },
  {
@@ -5171,7 +5171,7 @@
   "n_releases": 75,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 976759165,
+  "deps": 979675469,
   "topics": [
    "Asynchronous"
   ],
@@ -5185,7 +5185,7 @@
   ],
   "repo": "https://github.com/rust-lang/futures-rs",
   "home": "https://rust-lang.github.io/futures-rs",
-  "downloads": 230149307,
+  "downloads": 231792418,
   "rank": 192
  },
  {
@@ -5198,7 +5198,7 @@
   "n_releases": 6,
   "license": "MIT OR Apache-2.0",
   "python": "1.66.0",
-  "deps": 843826583,
+  "deps": 846802017,
   "topics": [
    "Command-line interface"
   ],
@@ -5213,7 +5213,7 @@
   ],
   "repo": "https://github.com/rust-cli/anstyle.git",
   "home": "",
-  "downloads": 229464548,
+  "downloads": 231087184,
   "rank": 193
  },
  {
@@ -5226,7 +5226,7 @@
   "n_releases": 41,
   "license": "MIT OR Apache-2.0",
   "python": "1.61",
-  "deps": 854009745,
+  "deps": 856990353,
   "topics": [
    "Concurrency",
    "Memory management",
@@ -5244,37 +5244,8 @@
   ],
   "repo": "https://github.com/crossbeam-rs/crossbeam",
   "home": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-epoch",
-  "downloads": 229288884,
+  "downloads": 230943457,
   "rank": 194
- },
- {
-  "name": "ipnet",
-  "slug": "ipnet",
-  "summary": "Provides types and useful methods for working with IPv4 and IPv6 network addresses, commonly called IP prefixes. The new `IpNet`, `Ipv4Net`, and `Ipv6Net` types build on the existing `IpAddr`, `Ipv4Addr`, and `Ipv6Addr` types already provided in Rust's standard library and align to their design to stay consistent. The module also provides useful traits that extend `Ipv4Addr` and `Ipv6Addr` with methods for `Add`, `Sub`, `BitAnd`, and `BitOr` operations. The module only uses stable feature so it is guaranteed to compile using the stable toolchain.",
-  "version": "2.12.2",
-  "released": "2026-09-06",
-  "first_release": "2017-08-14",
-  "n_releases": 72,
-  "license": "MIT OR Apache-2.0",
-  "python": "Not specified",
-  "deps": 774799404,
-  "topics": [
-   "Network programming"
-  ],
-  "tags": [
-   "Network programming"
-  ],
-  "keywords": [
-   "cidr",
-   "ip",
-   "network",
-   "prefix",
-   "subnet"
-  ],
-  "repo": "https://github.com/krisprice/ipnet",
-  "home": "",
-  "downloads": 227534518,
-  "rank": 195
  },
  {
   "name": "powerfmt",
@@ -5286,7 +5257,7 @@
   "n_releases": 5,
   "license": "MIT OR Apache-2.0",
   "python": "1.79.0",
-  "deps": 735306400,
+  "deps": 738619214,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -5302,7 +5273,36 @@
   ],
   "repo": "https://github.com/jhpratt/powerfmt",
   "home": "",
-  "downloads": 227422179,
+  "downloads": 229527958,
+  "rank": 195
+ },
+ {
+  "name": "ipnet",
+  "slug": "ipnet",
+  "summary": "Provides types and useful methods for working with IPv4 and IPv6 network addresses, commonly called IP prefixes. The new `IpNet`, `Ipv4Net`, and `Ipv6Net` types build on the existing `IpAddr`, `Ipv4Addr`, and `Ipv6Addr` types already provided in Rust's standard library and align to their design to stay consistent. The module also provides useful traits that extend `Ipv4Addr` and `Ipv6Addr` with methods for `Add`, `Sub`, `BitAnd`, and `BitOr` operations. The module only uses stable feature so it is guaranteed to compile using the stable toolchain.",
+  "version": "2.12.2",
+  "released": "2026-09-06",
+  "first_release": "2017-08-14",
+  "n_releases": 72,
+  "license": "MIT OR Apache-2.0",
+  "python": "Not specified",
+  "deps": 777953036,
+  "topics": [
+   "Network programming"
+  ],
+  "tags": [
+   "Network programming"
+  ],
+  "keywords": [
+   "cidr",
+   "ip",
+   "network",
+   "prefix",
+   "subnet"
+  ],
+  "repo": "https://github.com/krisprice/ipnet",
+  "home": "",
+  "downloads": 229496434,
   "rank": 196
  },
  {
@@ -5315,7 +5315,7 @@
   "n_releases": 12,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 824532749,
+  "deps": 827817111,
   "topics": [
    "async",
    "channel"
@@ -5328,7 +5328,7 @@
   ],
   "repo": "https://github.com/seanmonstar/want",
   "home": "",
-  "downloads": 226926097,
+  "downloads": 229062790,
   "rank": 197
  },
  {
@@ -5341,7 +5341,7 @@
   "n_releases": 9,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 842539284,
+  "deps": 845703177,
   "topics": [
    "Encoding",
    "No standard library"
@@ -5354,8 +5354,34 @@
   ],
   "repo": "https://github.com/KokaKiwi/rust-hex",
   "home": "",
-  "downloads": 226790091,
+  "downloads": 228725511,
   "rank": 198
+ },
+ {
+  "name": "async-trait",
+  "slug": "async-trait",
+  "summary": "Type erasure for async trait methods",
+  "version": "0.1.92",
+  "released": "2026-08-08",
+  "first_release": "2019-07-23",
+  "n_releases": 93,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.71",
+  "deps": 856425864,
+  "topics": [
+   "Asynchronous",
+   "No standard library"
+  ],
+  "tags": [
+   "Asynchronous"
+  ],
+  "keywords": [
+   "async"
+  ],
+  "repo": "https://github.com/dtolnay/async-trait",
+  "home": "",
+  "downloads": 228237121,
+  "rank": 199
  },
  {
   "name": "anstyle-query",
@@ -5367,7 +5393,7 @@
   "n_releases": 10,
   "license": "MIT OR Apache-2.0",
   "python": "1.66.0",
-  "deps": 841590219,
+  "deps": 844533981,
   "topics": [
    "Command-line interface"
   ],
@@ -5382,33 +5408,7 @@
   ],
   "repo": "https://github.com/rust-cli/anstyle.git",
   "home": "",
-  "downloads": 226551690,
-  "rank": 199
- },
- {
-  "name": "async-trait",
-  "slug": "async-trait",
-  "summary": "Type erasure for async trait methods",
-  "version": "0.1.92",
-  "released": "2026-08-08",
-  "first_release": "2019-07-23",
-  "n_releases": 93,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.71",
-  "deps": 853284614,
-  "topics": [
-   "Asynchronous",
-   "No standard library"
-  ],
-  "tags": [
-   "Asynchronous"
-  ],
-  "keywords": [
-   "async"
-  ],
-  "repo": "https://github.com/dtolnay/async-trait",
-  "home": "",
-  "downloads": 226353545,
+  "downloads": 228171295,
   "rank": 200
  },
  {
@@ -5421,7 +5421,7 @@
   "n_releases": 66,
   "license": "MIT OR Apache-2.0",
   "python": "1.62.0",
-  "deps": 858127371,
+  "deps": 861212123,
   "topics": [
    "Date and time",
    "Internationalization (i18n)",
@@ -5437,7 +5437,7 @@
   ],
   "repo": "https://github.com/strawlab/iana-time-zone",
   "home": "",
-  "downloads": 225758972,
+  "downloads": 227608107,
   "rank": 201
  },
  {
@@ -5450,7 +5450,7 @@
   "n_releases": 12,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 578240124,
+  "deps": 581534273,
   "topics": [
    "Algorithms",
    "No standard library"
@@ -5467,7 +5467,7 @@
   ],
   "repo": "https://github.com/mcountryman/simd-adler32",
   "home": "",
-  "downloads": 225312047,
+  "downloads": 227379442,
   "rank": 202
  },
  {
@@ -5480,7 +5480,7 @@
   "n_releases": 58,
   "license": "Unlicense OR MIT",
   "python": "1.60",
-  "deps": 992330249,
+  "deps": 995373200,
   "topics": [
    "Encoding",
    "No standard library",
@@ -5499,7 +5499,7 @@
   ],
   "repo": "https://github.com/BurntSushi/byteorder",
   "home": "https://github.com/BurntSushi/byteorder",
-  "downloads": 224140817,
+  "downloads": 225881743,
   "rank": 203
  },
  {
@@ -5512,7 +5512,7 @@
   "n_releases": 41,
   "license": "Unlicense/MIT",
   "python": "Not specified",
-  "deps": 811427555,
+  "deps": 814498783,
   "topics": [
    "Filesystem"
   ],
@@ -5527,7 +5527,7 @@
   ],
   "repo": "https://github.com/BurntSushi/walkdir",
   "home": "",
-  "downloads": 222833836,
+  "downloads": 224605777,
   "rank": 204
  },
  {
@@ -5540,7 +5540,7 @@
   "n_releases": 7,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 701673469,
+  "deps": 704950606,
   "topics": [
    "Asynchronous",
    "Network programming"
@@ -5552,7 +5552,7 @@
   "keywords": [],
   "repo": "https://github.com/tower-rs/tower",
   "home": "https://github.com/tower-rs/tower",
-  "downloads": 222328684,
+  "downloads": 224453766,
   "rank": 205
  },
  {
@@ -5565,7 +5565,7 @@
   "n_releases": 25,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 734787775,
+  "deps": 737812390,
   "topics": [
    "Algorithms",
    "Cryptography"
@@ -5582,7 +5582,7 @@
   ],
   "repo": "https://github.com/jedisct1/rust-siphash",
   "home": "https://docs.rs/siphasher",
-  "downloads": 221830522,
+  "downloads": 223677609,
   "rank": 206
  },
  {
@@ -5595,7 +5595,7 @@
   "n_releases": 7,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 818480054,
+  "deps": 821638701,
   "topics": [
    "Concurrency",
    "No standard library"
@@ -5609,7 +5609,7 @@
   ],
   "repo": "https://github.com/seanmonstar/try-lock",
   "home": "https://github.com/seanmonstar/try-lock",
-  "downloads": 221541547,
+  "downloads": 223549735,
   "rank": 207
  },
  {
@@ -5622,7 +5622,7 @@
   "n_releases": 25,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85.0",
-  "deps": 617445699,
+  "deps": 620737460,
   "topics": [
    "bitmap",
    "data-structures"
@@ -5637,7 +5637,7 @@
   ],
   "repo": "https://github.com/contain-rs/bit-vec",
   "home": "",
-  "downloads": 221122502,
+  "downloads": 223344184,
   "rank": 208
  },
  {
@@ -5650,7 +5650,7 @@
   "n_releases": 11,
   "license": "Unlicense/MIT",
   "python": "Not specified",
-  "deps": 789470685,
+  "deps": 792415446,
   "topics": [
    "file",
    "same"
@@ -5664,7 +5664,7 @@
   ],
   "repo": "https://github.com/BurntSushi/same-file",
   "home": "https://github.com/BurntSushi/same-file",
-  "downloads": 220830532,
+  "downloads": 222504109,
   "rank": 209
  },
  {
@@ -5677,7 +5677,7 @@
   "n_releases": 57,
   "license": "MIT OR Apache-2.0",
   "python": "1.71.1",
-  "deps": 765907871,
+  "deps": 768989050,
   "topics": [
    "Memory management",
    "No standard library",
@@ -5693,7 +5693,7 @@
   ],
   "repo": "https://github.com/fitzgen/bumpalo",
   "home": "",
-  "downloads": 219700042,
+  "downloads": 221562508,
   "rank": 210
  },
  {
@@ -5706,7 +5706,7 @@
   "n_releases": 29,
   "license": "MIT OR Apache-2.0",
   "python": "1.63",
-  "deps": 876463909,
+  "deps": 879415093,
   "topics": [
    "concurrent",
    "thread"
@@ -5719,7 +5719,7 @@
   ],
   "repo": "https://github.com/Amanieu/thread_local-rs",
   "home": "",
-  "downloads": 219412618,
+  "downloads": 221103077,
   "rank": 211
  },
  {
@@ -5732,7 +5732,7 @@
   "n_releases": 5,
   "license": "Apache-2.0 OR MIT",
   "python": "Not specified",
-  "deps": 803312678,
+  "deps": 806164610,
   "topics": [
    "No standard library",
    "Parsing tools"
@@ -5747,7 +5747,7 @@
   ],
   "repo": "https://github.com/alacritty/vte",
   "home": "",
-  "downloads": 217307651,
+  "downloads": 218911959,
   "rank": 212
  },
  {
@@ -5760,7 +5760,7 @@
   "n_releases": 42,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 796320102,
+  "deps": 799484938,
   "topics": [
    "media-extensions",
    "mime"
@@ -5773,7 +5773,7 @@
   ],
   "repo": "https://github.com/hyperium/mime",
   "home": "",
-  "downloads": 216364288,
+  "downloads": 218395490,
   "rank": 213
  },
  {
@@ -5786,7 +5786,7 @@
   "n_releases": 49,
   "license": "MIT",
   "python": "1.71",
-  "deps": 843501370,
+  "deps": 846519684,
   "topics": [
    "mutex",
    "spinlock"
@@ -5799,7 +5799,7 @@
   ],
   "repo": "https://codeberg.org/zesterer/spin",
   "home": "",
-  "downloads": 215908217,
+  "downloads": 217878891,
   "rank": 214
  },
  {
@@ -5812,7 +5812,7 @@
   "n_releases": 8,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 602110286,
+  "deps": 604920910,
   "topics": [
    "Windows APIs"
   ],
@@ -5822,7 +5822,7 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 215222108,
+  "downloads": 216889430,
   "rank": 215
  },
  {
@@ -5835,13 +5835,13 @@
   "n_releases": 10,
   "license": "MIT OR Apache-2.0",
   "python": "1.60.0",
-  "deps": 782884092,
+  "deps": 785827039,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rustls/openssl-probe",
   "home": "https://github.com/rustls/openssl-probe",
-  "downloads": 214898570,
+  "downloads": 216752891,
   "rank": 216
  },
  {
@@ -5854,13 +5854,13 @@
   "n_releases": 6,
   "license": "MIT OR Apache-2.0",
   "python": "1.48.0",
-  "deps": 709798099,
+  "deps": 712628708,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/polyfill-rs/is_terminal_polyfill",
   "home": "",
-  "downloads": 214221771,
+  "downloads": 215820092,
   "rank": 217
  },
  {
@@ -5873,13 +5873,13 @@
   "n_releases": 36,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 728516503,
+  "deps": 731530958,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/rust-lang/jobserver-rs",
   "home": "https://github.com/rust-lang/jobserver-rs",
-  "downloads": 213054119,
+  "downloads": 214948250,
   "rank": 218
  },
  {
@@ -5892,7 +5892,7 @@
   "n_releases": 19,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 469697946,
+  "deps": 472893318,
   "topics": [
    "Configuration",
    "Encoding",
@@ -5911,8 +5911,38 @@
   ],
   "repo": "https://github.com/toml-rs/toml",
   "home": "",
-  "downloads": 211420044,
+  "downloads": 213489091,
   "rank": 219
+ },
+ {
+  "name": "strum_macros",
+  "slug": "strum-macros",
+  "summary": "Helpful macros for working with enums and strings",
+  "version": "0.28.0",
+  "released": "2026-02-22",
+  "first_release": "2017-02-12",
+  "n_releases": 49,
+  "license": "MIT",
+  "python": "1.71",
+  "deps": 818855560,
+  "topics": [
+   "Parsing tools",
+   "Procedural macro helpers"
+  ],
+  "tags": [
+   "Parsing tools",
+   "Procedural macro helpers"
+  ],
+  "keywords": [
+   "enum",
+   "macros",
+   "proc-macros",
+   "string"
+  ],
+  "repo": "https://github.com/Peternator7/strum",
+  "home": "https://github.com/Peternator7/strum",
+  "downloads": 211613645,
+  "rank": 220
  },
  {
   "name": "crossbeam-deque",
@@ -5924,7 +5954,7 @@
   "n_releases": 28,
   "license": "MIT OR Apache-2.0",
   "python": "1.61",
-  "deps": 805333064,
+  "deps": 808029445,
   "topics": [
    "Algorithms",
    "Concurrency",
@@ -5943,37 +5973,7 @@
   ],
   "repo": "https://github.com/crossbeam-rs/crossbeam",
   "home": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-deque",
-  "downloads": 210066462,
-  "rank": 220
- },
- {
-  "name": "strum_macros",
-  "slug": "strum-macros",
-  "summary": "Helpful macros for working with enums and strings",
-  "version": "0.28.0",
-  "released": "2026-02-22",
-  "first_release": "2017-02-12",
-  "n_releases": 49,
-  "license": "MIT",
-  "python": "1.71",
-  "deps": 816085874,
-  "topics": [
-   "Parsing tools",
-   "Procedural macro helpers"
-  ],
-  "tags": [
-   "Parsing tools",
-   "Procedural macro helpers"
-  ],
-  "keywords": [
-   "enum",
-   "macros",
-   "proc-macros",
-   "string"
-  ],
-  "repo": "https://github.com/Peternator7/strum",
-  "home": "https://github.com/Peternator7/strum",
-  "downloads": 209859760,
+  "downloads": 211525496,
   "rank": 221
  },
  {
@@ -5986,7 +5986,7 @@
   "n_releases": 98,
   "license": "MIT OR Apache-2.0",
   "python": "1.60.0",
-  "deps": 945130039,
+  "deps": 947967659,
   "topics": [
    "Algorithms",
    "Data structures",
@@ -6004,7 +6004,7 @@
   ],
   "repo": "https://github.com/tkaitchuck/ahash",
   "home": "",
-  "downloads": 208636043,
+  "downloads": 210245769,
   "rank": 222
  },
  {
@@ -6017,7 +6017,7 @@
   "n_releases": 67,
   "license": "MIT",
   "python": "1.65.0",
-  "deps": 782522576,
+  "deps": 785331308,
   "topics": [
    "Asynchronous",
    "Debugging",
@@ -6036,7 +6036,7 @@
   ],
   "repo": "https://github.com/tokio-rs/tracing",
   "home": "https://tokio.rs",
-  "downloads": 208504427,
+  "downloads": 210120790,
   "rank": 223
  },
  {
@@ -6049,7 +6049,7 @@
   "n_releases": 40,
   "license": "MIT",
   "python": "1.71",
-  "deps": 807012609,
+  "deps": 809748840,
   "topics": [
    "Parsing tools",
    "Procedural macro helpers"
@@ -6066,35 +6066,8 @@
   ],
   "repo": "https://github.com/Peternator7/strum",
   "home": "https://github.com/Peternator7/strum",
-  "downloads": 207963062,
+  "downloads": 209695348,
   "rank": 224
- },
- {
-  "name": "wasi",
-  "slug": "wasi",
-  "summary": "WASI API bindings for Rust",
-  "version": "0.14.7+wasi-0.2.4",
-  "released": "2025-09-15",
-  "first_release": "2019-03-27",
-  "n_releases": 27,
-  "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
-  "python": "1.82.0",
-  "deps": 929157565,
-  "topics": [
-   "No standard library",
-   "WebAssembly"
-  ],
-  "tags": [
-   "WebAssembly"
-  ],
-  "keywords": [
-   "wasm",
-   "webassembly"
-  ],
-  "repo": "https://github.com/bytecodealliance/wasi-rs",
-  "home": "",
-  "downloads": 205166031,
-  "rank": 225
  },
  {
   "name": "portable-atomic",
@@ -6106,7 +6079,7 @@
   "n_releases": 54,
   "license": "Apache-2.0 OR MIT",
   "python": "1.34",
-  "deps": 625025604,
+  "deps": 627845098,
   "topics": [
    "Concurrency",
    "Embedded development",
@@ -6123,7 +6096,34 @@
   ],
   "repo": "https://github.com/taiki-e/portable-atomic",
   "home": "",
-  "downloads": 204929344,
+  "downloads": 206681025,
+  "rank": 225
+ },
+ {
+  "name": "wasi",
+  "slug": "wasi",
+  "summary": "WASI API bindings for Rust",
+  "version": "0.14.7+wasi-0.2.4",
+  "released": "2025-09-15",
+  "first_release": "2019-03-27",
+  "n_releases": 27,
+  "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+  "python": "1.82.0",
+  "deps": 931702800,
+  "topics": [
+   "No standard library",
+   "WebAssembly"
+  ],
+  "tags": [
+   "WebAssembly"
+  ],
+  "keywords": [
+   "wasm",
+   "webassembly"
+  ],
+  "repo": "https://github.com/bytecodealliance/wasi-rs",
+  "home": "",
+  "downloads": 206563671,
   "rank": 226
  },
  {
@@ -6136,13 +6136,13 @@
   "n_releases": 117,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 897269293,
+  "deps": 899779474,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://gitlab.redox-os.org/redox-os/kernel",
   "home": "",
-  "downloads": 204341376,
+  "downloads": 205736917,
   "rank": 227
  },
  {
@@ -6155,7 +6155,7 @@
   "n_releases": 24,
   "license": "Apache-2.0 OR ISC OR MIT",
   "python": "1.71",
-  "deps": 720915527,
+  "deps": 723626472,
   "topics": [
    "Cryptography",
    "Network programming"
@@ -6167,7 +6167,7 @@
   "keywords": [],
   "repo": "https://github.com/rustls/rustls-native-certs",
   "home": "https://github.com/rustls/rustls-native-certs",
-  "downloads": 203019793,
+  "downloads": 204747480,
   "rank": 228
  },
  {
@@ -6180,7 +6180,7 @@
   "n_releases": 11,
   "license": "MIT OR Apache-2.0",
   "python": "1.56",
-  "deps": 764978376,
+  "deps": 767934159,
   "topics": [
    "http",
    "time"
@@ -6195,7 +6195,7 @@
   ],
   "repo": "https://github.com/pyfisch/httpdate",
   "home": "",
-  "downloads": 202639490,
+  "downloads": 204561703,
   "rank": 229
  },
  {
@@ -6208,7 +6208,7 @@
   "n_releases": 19,
   "license": "MIT/Apache-2.0",
   "python": "Not specified",
-  "deps": 732315203,
+  "deps": 735180477,
   "topics": [
    "Encoding",
    "Web programming"
@@ -6224,7 +6224,7 @@
   ],
   "repo": "https://github.com/nox/serde_urlencoded",
   "home": "",
-  "downloads": 200957599,
+  "downloads": 202764310,
   "rank": 230
  },
  {
@@ -6237,7 +6237,7 @@
   "n_releases": 5,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 727819655,
+  "deps": 730254178,
   "topics": [
    "Windows APIs"
   ],
@@ -6247,7 +6247,7 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 199892950,
+  "downloads": 201226183,
   "rank": 231
  },
  {
@@ -6255,18 +6255,18 @@
   "slug": "allocator-api2",
   "summary": "Mirror of Rust's allocator API",
   "version": "0.4.0",
-  "released": "2025-12-11",
+  "released": "2026-11-26",
   "first_release": "2023-02-27",
-  "n_releases": 31,
+  "n_releases": 32,
   "license": "MIT OR Apache-2.0",
-  "python": "1.64.0",
-  "deps": 645413500,
+  "python": "1.63",
+  "deps": 648287991,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/zakarumych/allocator-api2",
   "home": "https://github.com/zakarumych/allocator-api2",
-  "downloads": 198516268,
+  "downloads": 200346842,
   "rank": 232
  },
  {
@@ -6279,7 +6279,7 @@
   "n_releases": 57,
   "license": "MIT OR Apache-2.0",
   "python": "1.51",
-  "deps": 729238002,
+  "deps": 731957716,
   "topics": [
    "Data structures",
    "No standard library"
@@ -6295,7 +6295,7 @@
   ],
   "repo": "https://github.com/bluss/arrayvec",
   "home": "",
-  "downloads": 196344724,
+  "downloads": 198035051,
   "rank": 233
  },
  {
@@ -6308,7 +6308,7 @@
   "n_releases": 27,
   "license": "MIT OR Apache-2.0",
   "python": "1.85.0",
-  "deps": 716992343,
+  "deps": 719660119,
   "topics": [
    "text",
    "unicode"
@@ -6323,7 +6323,7 @@
   ],
   "repo": "https://github.com/unicode-rs/unicode-segmentation",
   "home": "https://github.com/unicode-rs/unicode-segmentation",
-  "downloads": 194717378,
+  "downloads": 196276923,
   "rank": 234
  },
  {
@@ -6336,7 +6336,7 @@
   "n_releases": 17,
   "license": "MIT",
   "python": "1.42.0",
-  "deps": 707000957,
+  "deps": 709662937,
   "topics": [
    "Concurrency",
    "Data structures",
@@ -6355,7 +6355,7 @@
   ],
   "repo": "https://github.com/hawkw/sharded-slab",
   "home": "https://github.com/hawkw/sharded-slab",
-  "downloads": 192458252,
+  "downloads": 194039265,
   "rank": 235
  },
  {
@@ -6368,7 +6368,7 @@
   "n_releases": 104,
   "license": "MIT",
   "python": "1.86",
-  "deps": 580478037,
+  "deps": 583149015,
   "topics": [
    "Asynchronous",
    "Encoding",
@@ -6390,7 +6390,7 @@
   ],
   "repo": "https://github.com/tafia/quick-xml",
   "home": "",
-  "downloads": 191828448,
+  "downloads": 193526605,
   "rank": 236
  },
  {
@@ -6403,7 +6403,7 @@
   "n_releases": 130,
   "license": "MIT OR Apache-2.0",
   "python": "1.81",
-  "deps": 691810642,
+  "deps": 694407819,
   "topics": [
    "WebAssembly"
   ],
@@ -6413,7 +6413,7 @@
   "keywords": [],
   "repo": "https://github.com/wasm-bindgen/wasm-bindgen",
   "home": "https://wasm-bindgen.github.io/wasm-bindgen",
-  "downloads": 191629565,
+  "downloads": 193185631,
   "rank": 237
  },
  {
@@ -6426,13 +6426,13 @@
   "n_releases": 113,
   "license": "MIT OR Apache-2.0",
   "python": "1.81",
-  "deps": 691012720,
+  "deps": 693609090,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support",
   "home": "https://wasm-bindgen.github.io/wasm-bindgen/",
-  "downloads": 191471632,
+  "downloads": 193028125,
   "rank": 238
  },
  {
@@ -6445,13 +6445,13 @@
   "n_releases": 132,
   "license": "MIT OR Apache-2.0",
   "python": "1.81",
-  "deps": 690387442,
+  "deps": 692978180,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared",
   "home": "https://wasm-bindgen.github.io/wasm-bindgen/",
-  "downloads": 191139529,
+  "downloads": 192691810,
   "rank": 239
  },
  {
@@ -6464,32 +6464,38 @@
   "n_releases": 131,
   "license": "MIT OR Apache-2.0",
   "python": "1.81",
-  "deps": 690896977,
+  "deps": 693490912,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro",
   "home": "https://wasm-bindgen.github.io/wasm-bindgen/",
-  "downloads": 191052894,
+  "downloads": 192608506,
   "rank": 240
  },
  {
-  "name": "nu-ansi-term",
-  "slug": "nu-ansi-term",
-  "summary": "Library for ANSI terminal colors and styles (bold, underline)",
-  "version": "0.50.3",
-  "released": "2025-10-10",
-  "first_release": "2021-03-09",
-  "n_releases": 26,
-  "license": "MIT",
-  "python": "1.62.1",
-  "deps": 684983444,
-  "topics": [],
+  "name": "bit-set",
+  "slug": "bit-set",
+  "summary": "A set of bits",
+  "version": "0.11.1",
+  "released": "2026-07-10",
+  "first_release": "2015-06-03",
+  "n_releases": 17,
+  "license": "Apache-2.0 OR MIT",
+  "python": "1.85.0",
+  "deps": 558715072,
+  "topics": [
+   "bitset",
+   "data-structures"
+  ],
   "tags": [],
-  "keywords": [],
-  "repo": "https://github.com/nushell/nu-ansi-term",
-  "home": "",
-  "downloads": 188936910,
+  "keywords": [
+   "bitset",
+   "data-structures"
+  ],
+  "repo": "https://github.com/contain-rs/bit-vec",
+  "home": "https://github.com/contain-rs/bit-vec",
+  "downloads": 190438110,
   "rank": 241
  },
  {
@@ -6502,7 +6508,7 @@
   "n_releases": 24,
   "license": "MIT OR Apache-2.0",
   "python": "1.82.0",
-  "deps": 692545804,
+  "deps": 695202830,
   "topics": [
    "Procedural macro helpers"
   ],
@@ -6517,32 +6523,26 @@
   ],
   "repo": "https://github.com/bkchr/proc-macro-crate",
   "home": "",
-  "downloads": 188808566,
+  "downloads": 190435848,
   "rank": 242
  },
  {
-  "name": "bit-set",
-  "slug": "bit-set",
-  "summary": "A set of bits",
-  "version": "0.11.1",
-  "released": "2026-07-10",
-  "first_release": "2015-06-03",
-  "n_releases": 17,
-  "license": "Apache-2.0 OR MIT",
-  "python": "1.85.0",
-  "deps": 555940463,
-  "topics": [
-   "bitset",
-   "data-structures"
-  ],
+  "name": "nu-ansi-term",
+  "slug": "nu-ansi-term",
+  "summary": "Library for ANSI terminal colors and styles (bold, underline)",
+  "version": "0.50.3",
+  "released": "2025-10-10",
+  "first_release": "2021-03-09",
+  "n_releases": 26,
+  "license": "MIT",
+  "python": "1.62.1",
+  "deps": 687561139,
+  "topics": [],
   "tags": [],
-  "keywords": [
-   "bitset",
-   "data-structures"
-  ],
-  "repo": "https://github.com/contain-rs/bit-vec",
-  "home": "https://github.com/contain-rs/bit-vec",
-  "downloads": 188612684,
+  "keywords": [],
+  "repo": "https://github.com/nushell/nu-ansi-term",
+  "home": "",
+  "downloads": 190433738,
   "rank": 243
  },
  {
@@ -6555,7 +6555,7 @@
   "n_releases": 22,
   "license": "MIT",
   "python": "1.63",
-  "deps": 625890545,
+  "deps": 628548111,
   "topics": [
    "No standard library"
   ],
@@ -6566,7 +6566,7 @@
   ],
   "repo": "https://github.com/rust-lang/compiler-builtins",
   "home": "",
-  "downloads": 187976571,
+  "downloads": 189637225,
   "rank": 244
  },
  {
@@ -6579,7 +6579,7 @@
   "n_releases": 48,
   "license": "Apache-2.0",
   "python": "1.85",
-  "deps": 741827054,
+  "deps": 744184748,
   "topics": [
    "Encoding"
   ],
@@ -6592,7 +6592,7 @@
   ],
   "repo": "https://github.com/tokio-rs/prost",
   "home": "",
-  "downloads": 185551414,
+  "downloads": 187094629,
   "rank": 245
  },
  {
@@ -6605,7 +6605,7 @@
   "n_releases": 30,
   "license": "MIT OR Apache-2.0",
   "python": "1.63.0",
-  "deps": 760330131,
+  "deps": 762726895,
   "topics": [
    "Filesystem"
   ],
@@ -6615,7 +6615,7 @@
   "keywords": [],
   "repo": "https://github.com/rust-lang/glob",
   "home": "https://github.com/rust-lang/glob",
-  "downloads": 184003621,
+  "downloads": 185353011,
   "rank": 246
  },
  {
@@ -6628,7 +6628,7 @@
   "n_releases": 48,
   "license": "MIT",
   "python": "1.85",
-  "deps": 599710892,
+  "deps": 602220204,
   "topics": [
    "Data structures"
   ],
@@ -6638,7 +6638,7 @@
   "keywords": [],
   "repo": "https://github.com/rust-phf/rust-phf",
   "home": "",
-  "downloads": 182060184,
+  "downloads": 183528909,
   "rank": 247
  },
  {
@@ -6651,13 +6651,13 @@
   "n_releases": 44,
   "license": "Apache-2.0",
   "python": "1.85",
-  "deps": 727985994,
+  "deps": 730281438,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/tokio-rs/prost",
   "home": "",
-  "downloads": 181850322,
+  "downloads": 183336807,
   "rank": 248
  },
  {
@@ -6670,7 +6670,7 @@
   "n_releases": 15,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 678784671,
+  "deps": 681136933,
   "topics": [
    "Text processing"
   ],
@@ -6684,7 +6684,7 @@
   ],
   "repo": "https://github.com/rutrum/convert-case",
   "home": "",
-  "downloads": 181676501,
+  "downloads": 183165834,
   "rank": 249
  },
  {
@@ -6697,7 +6697,7 @@
   "n_releases": 66,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 612735913,
+  "deps": 615441306,
   "topics": [
    "Cryptography",
    "Data structures",
@@ -6720,7 +6720,7 @@
   ],
   "repo": "https://github.com/RustCrypto/formats",
   "home": "https://github.com/RustCrypto/formats/tree/master/der",
-  "downloads": 181059767,
+  "downloads": 182914805,
   "rank": 250
  },
  {
@@ -6733,7 +6733,7 @@
   "n_releases": 40,
   "license": "MIT OR Apache-2.0",
   "python": "1.80",
-  "deps": 697505333,
+  "deps": 699815426,
   "topics": [
    "Concurrency"
   ],
@@ -6749,7 +6749,7 @@
   ],
   "repo": "https://github.com/rayon-rs/rayon",
   "home": "",
-  "downloads": 181027647,
+  "downloads": 182255009,
   "rank": 251
  },
  {
@@ -6762,7 +6762,7 @@
   "n_releases": 9,
   "license": "MIT",
   "python": "1.56.0",
-  "deps": 699560290,
+  "deps": 701990266,
   "topics": [
    "Asynchronous",
    "Debugging"
@@ -6778,31 +6778,8 @@
   ],
   "repo": "https://github.com/tokio-rs/tracing",
   "home": "https://tokio.rs",
-  "downloads": 179086348,
+  "downloads": 180530997,
   "rank": 252
- },
- {
-  "name": "js-sys",
-  "slug": "js-sys",
-  "summary": "Bindings for all JS global objects and functions in all JS environments like\nNode.js and browsers, built on `#[wasm_bindgen]` using the `wasm-bindgen` crate.",
-  "version": "0.3.107",
-  "released": "2026-10-30",
-  "first_release": "2018-07-19",
-  "n_releases": 115,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.81",
-  "deps": 643953672,
-  "topics": [
-   "WebAssembly"
-  ],
-  "tags": [
-   "WebAssembly"
-  ],
-  "keywords": [],
-  "repo": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys",
-  "home": "https://wasm-bindgen.github.io/wasm-bindgen/",
-  "downloads": 178624610,
-  "rank": 253
  },
  {
   "name": "matchit",
@@ -6814,7 +6791,7 @@
   "n_releases": 28,
   "license": "MIT AND BSD-3-Clause",
   "python": "1.66",
-  "deps": 594518467,
+  "deps": 597037620,
   "topics": [
    "Algorithms",
    "Network programming"
@@ -6832,31 +6809,31 @@
   ],
   "repo": "https://github.com/ibraheemdev/matchit",
   "home": "",
-  "downloads": 178534309,
-  "rank": 254
+  "downloads": 180161903,
+  "rank": 253
  },
  {
-  "name": "windows-core",
-  "slug": "windows-core",
-  "summary": "Core type support for COM and Windows",
-  "version": "0.100.0",
-  "released": "2026-09-03",
-  "first_release": "2021-11-15",
-  "n_releases": 21,
+  "name": "js-sys",
+  "slug": "js-sys",
+  "summary": "Bindings for all JS global objects and functions in all JS environments like\nNode.js and browsers, built on `#[wasm_bindgen]` using the `wasm-bindgen` crate.",
+  "version": "0.3.107",
+  "released": "2026-10-30",
+  "first_release": "2018-07-19",
+  "n_releases": 115,
   "license": "MIT OR Apache-2.0",
-  "python": "1.95",
-  "deps": 574457087,
+  "python": "1.81",
+  "deps": 646343257,
   "topics": [
-   "Windows APIs"
+   "WebAssembly"
   ],
   "tags": [
-   "Windows APIs"
+   "WebAssembly"
   ],
   "keywords": [],
-  "repo": "https://github.com/microsoft/windows-rs",
-  "home": "",
-  "downloads": 178052134,
-  "rank": 255
+  "repo": "https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys",
+  "home": "https://wasm-bindgen.github.io/wasm-bindgen/",
+  "downloads": 180057171,
+  "rank": 254
  },
  {
   "name": "axum",
@@ -6868,7 +6845,7 @@
   "n_releases": 94,
   "license": "MIT",
   "python": "1.80",
-  "deps": 622843964,
+  "deps": 625337886,
   "topics": [
    "Asynchronous",
    "HTTP server",
@@ -6886,7 +6863,30 @@
   ],
   "repo": "https://github.com/tokio-rs/axum",
   "home": "https://github.com/tokio-rs/axum",
-  "downloads": 177988412,
+  "downloads": 179610895,
+  "rank": 255
+ },
+ {
+  "name": "windows-core",
+  "slug": "windows-core",
+  "summary": "Core type support for COM and Windows",
+  "version": "0.100.0",
+  "released": "2026-09-03",
+  "first_release": "2021-11-15",
+  "n_releases": 21,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.95",
+  "deps": 576829587,
+  "topics": [
+   "Windows APIs"
+  ],
+  "tags": [
+   "Windows APIs"
+  ],
+  "keywords": [],
+  "repo": "https://github.com/microsoft/windows-rs",
+  "home": "",
+  "downloads": 179510758,
   "rank": 256
  },
  {
@@ -6899,7 +6899,7 @@
   "n_releases": 27,
   "license": "MIT/Apache-2.0",
   "python": "Not specified",
-  "deps": 621509371,
+  "deps": 624001641,
   "topics": [
    "Build Utils"
   ],
@@ -6914,7 +6914,7 @@
   ],
   "repo": "https://github.com/mcgoo/vcpkg-rs",
   "home": "",
-  "downloads": 177648736,
+  "downloads": 179209020,
   "rank": 257
  },
  {
@@ -6927,7 +6927,7 @@
   "n_releases": 28,
   "license": "MIT OR Apache-2.0",
   "python": "1.80",
-  "deps": 684523341,
+  "deps": 686798253,
   "topics": [
    "Concurrency"
   ],
@@ -6943,7 +6943,7 @@
   ],
   "repo": "https://github.com/rayon-rs/rayon",
   "home": "",
-  "downloads": 177073662,
+  "downloads": 178300015,
   "rank": 258
  },
  {
@@ -6956,7 +6956,7 @@
   "n_releases": 37,
   "license": "MIT",
   "python": "1.78",
-  "deps": 617075813,
+  "deps": 619555723,
   "topics": [
    "Asynchronous",
    "Network programming",
@@ -6974,7 +6974,7 @@
   ],
   "repo": "https://github.com/tokio-rs/axum",
   "home": "https://github.com/tokio-rs/axum",
-  "downloads": 176647308,
+  "downloads": 178265209,
   "rank": 259
  },
  {
@@ -6987,7 +6987,7 @@
   "n_releases": 13,
   "license": "MIT OR Apache-2.0",
   "python": "1.95",
-  "deps": 501673220,
+  "deps": 504024861,
   "topics": [
    "Windows APIs"
   ],
@@ -6997,7 +6997,7 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 173907380,
+  "downloads": 175375426,
   "rank": 260
  },
  {
@@ -7010,7 +7010,7 @@
   "n_releases": 42,
   "license": "ISC",
   "python": "1.88.0",
-  "deps": 668305629,
+  "deps": 670636519,
   "topics": [
    "API bindings"
   ],
@@ -7023,7 +7023,7 @@
   ],
   "repo": "https://github.com/nagisa/rust_libloading/",
   "home": "",
-  "downloads": 172312015,
+  "downloads": 173737485,
   "rank": 261
  },
  {
@@ -7036,13 +7036,13 @@
   "n_releases": 2,
   "license": "MIT/Apache-2.0",
   "python": "Not specified",
-  "deps": 608984767,
+  "deps": 611250257,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/TedDriggs/ident_case",
   "home": "",
-  "downloads": 171307602,
+  "downloads": 172644396,
   "rank": 262
  },
  {
@@ -7055,7 +7055,7 @@
   "n_releases": 3,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 630344667,
+  "deps": 632728779,
   "topics": [
    "Text processing"
   ],
@@ -7070,7 +7070,7 @@
   ],
   "repo": "https://github.com/hawkw/matchers",
   "home": "https://github.com/hawkw/matchers",
-  "downloads": 171145039,
+  "downloads": 172587260,
   "rank": 263
  },
  {
@@ -7083,7 +7083,7 @@
   "n_releases": 51,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 458717153,
+  "deps": 461046521,
   "topics": [
    "Asynchronous",
    "Network programming"
@@ -7097,7 +7097,7 @@
   ],
   "repo": "https://github.com/quinn-rs/quinn",
   "home": "",
-  "downloads": 170613373,
+  "downloads": 172011978,
   "rank": 264
  },
  {
@@ -7110,7 +7110,7 @@
   "n_releases": 55,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 579933326,
+  "deps": 582457589,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -7127,7 +7127,7 @@
   ],
   "repo": "https://github.com/RustCrypto/traits",
   "home": "",
-  "downloads": 169900970,
+  "downloads": 171601653,
   "rank": 265
  },
  {
@@ -7140,7 +7140,7 @@
   "n_releases": 33,
   "license": "MIT OR Apache-2.0",
   "python": "1.88.0",
-  "deps": 453450217,
+  "deps": 455794841,
   "topics": [
    "Asynchronous",
    "Network programming"
@@ -7154,7 +7154,7 @@
   ],
   "repo": "https://github.com/quinn-rs/quinn",
   "home": "",
-  "downloads": 169852182,
+  "downloads": 171294315,
   "rank": 266
  },
  {
@@ -7167,7 +7167,7 @@
   "n_releases": 44,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 735588575,
+  "deps": 737778645,
   "topics": [
    "Algorithms",
    "Concurrency",
@@ -7187,39 +7187,33 @@
   ],
   "repo": "https://github.com/crossbeam-rs/crossbeam",
   "home": "https://github.com/crossbeam-rs/crossbeam/tree/master/crossbeam-channel",
-  "downloads": 169769000,
+  "downloads": 170983806,
   "rank": 267
  },
  {
-  "name": "derive_more",
-  "slug": "derive-more",
-  "summary": "Adds #[derive(x)] macros for more traits",
-  "version": "2.1.1",
-  "released": "2025-12-22",
-  "first_release": "2016-03-28",
-  "n_releases": 51,
-  "license": "MIT",
-  "python": "1.81.0",
-  "deps": 623339146,
+  "name": "hybrid-array",
+  "slug": "hybrid-array",
+  "summary": "Hybrid typenum-based and const generic array types designed to provide the\nflexibility of typenum-based expressions while also allowing interoperability\nand a transition path to const generics",
+  "version": "0.4.15",
+  "released": "2026-09-08",
+  "first_release": "2022-05-07",
+  "n_releases": 44,
+  "license": "MIT OR Apache-2.0",
+  "python": "1.85",
+  "deps": 264883669,
   "topics": [
-   "Development tools",
-   "No standard library",
-   "Procedural macro helpers",
-   "Rust patterns"
+   "Data structures",
+   "No standard library"
   ],
   "tags": [
-   "Procedural macro helpers"
+   "Data structures"
   ],
   "keywords": [
-   "add",
-   "derive",
-   "display",
-   "from",
-   "intoiterator"
+   "generic-array"
   ],
-  "repo": "https://github.com/JelteF/derive_more",
+  "repo": "https://github.com/RustCrypto/hybrid-array",
   "home": "",
-  "downloads": 169120459,
+  "downloads": 170837953,
   "rank": 268
  },
  {
@@ -7232,7 +7226,7 @@
   "n_releases": 67,
   "license": "(Apache-2.0 OR MIT) AND BSD-3-Clause",
   "python": "1.88",
-  "deps": 670834975,
+  "deps": 673181323,
   "topics": [
    "Encoding",
    "Internationalization (i18n)",
@@ -7253,8 +7247,40 @@
   ],
   "repo": "https://github.com/hsivonen/encoding_rs",
   "home": "https://docs.rs/encoding_rs/",
-  "downloads": 168941886,
+  "downloads": 170404042,
   "rank": 269
+ },
+ {
+  "name": "derive_more",
+  "slug": "derive-more",
+  "summary": "Adds #[derive(x)] macros for more traits",
+  "version": "2.1.1",
+  "released": "2025-12-22",
+  "first_release": "2016-03-28",
+  "n_releases": 51,
+  "license": "MIT",
+  "python": "1.81.0",
+  "deps": 625514411,
+  "topics": [
+   "Development tools",
+   "No standard library",
+   "Procedural macro helpers",
+   "Rust patterns"
+  ],
+  "tags": [
+   "Procedural macro helpers"
+  ],
+  "keywords": [
+   "add",
+   "derive",
+   "display",
+   "from",
+   "intoiterator"
+  ],
+  "repo": "https://github.com/JelteF/derive_more",
+  "home": "",
+  "downloads": 170397901,
+  "rank": 270
  },
  {
   "name": "core-foundation",
@@ -7266,7 +7292,7 @@
   "n_releases": 32,
   "license": "MIT OR Apache-2.0",
   "python": "1.65",
-  "deps": 584919852,
+  "deps": 587105160,
   "topics": [
    "macOS APIs"
   ],
@@ -7280,33 +7306,7 @@
   ],
   "repo": "https://github.com/servo/core-foundation-rs",
   "home": "",
-  "downloads": 168822798,
-  "rank": 270
- },
- {
-  "name": "hybrid-array",
-  "slug": "hybrid-array",
-  "summary": "Hybrid typenum-based and const generic array types designed to provide the\nflexibility of typenum-based expressions while also allowing interoperability\nand a transition path to const generics",
-  "version": "0.4.15",
-  "released": "2026-09-08",
-  "first_release": "2022-05-07",
-  "n_releases": 44,
-  "license": "MIT OR Apache-2.0",
-  "python": "1.85",
-  "deps": 262069716,
-  "topics": [
-   "Data structures",
-   "No standard library"
-  ],
-  "tags": [
-   "Data structures"
-  ],
-  "keywords": [
-   "generic-array"
-  ],
-  "repo": "https://github.com/RustCrypto/hybrid-array",
-  "home": "",
-  "downloads": 168777226,
+  "downloads": 170155960,
   "rank": 271
  },
  {
@@ -7319,7 +7319,7 @@
   "n_releases": 66,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 637162518,
+  "deps": 639414824,
   "topics": [
    "Development tools"
   ],
@@ -7329,27 +7329,8 @@
   ],
   "repo": "https://github.com/dtolnay/prettyplease",
   "home": "",
-  "downloads": 168468857,
+  "downloads": 169866596,
   "rank": 272
- },
- {
-  "name": "tinyvec_macros",
-  "slug": "tinyvec-macros",
-  "summary": "Some macros for tiny containers",
-  "version": "0.1.1",
-  "released": "2023-02-02",
-  "first_release": "2020-08-09",
-  "n_releases": 2,
-  "license": "MIT OR Apache-2.0 OR Zlib",
-  "python": "Not specified",
-  "deps": 787508116,
-  "topics": [],
-  "tags": [],
-  "keywords": [],
-  "repo": "https://github.com/Soveu/tinyvec_macros",
-  "home": "",
-  "downloads": 167920652,
-  "rank": 273
  },
  {
   "name": "data-encoding",
@@ -7361,7 +7342,7 @@
   "n_releases": 26,
   "license": "MIT",
   "python": "1.48",
-  "deps": 557889231,
+  "deps": 560336263,
   "topics": [
    "Encoding",
    "No standard library"
@@ -7376,8 +7357,8 @@
   ],
   "repo": "https://github.com/ia0/data-encoding",
   "home": "",
-  "downloads": 167540999,
-  "rank": 274
+  "downloads": 169135057,
+  "rank": 273
  },
  {
   "name": "quinn",
@@ -7389,7 +7370,7 @@
   "n_releases": 41,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 448420985,
+  "deps": 450737771,
   "topics": [
    "Asynchronous",
    "Network programming"
@@ -7403,8 +7384,8 @@
   ],
   "repo": "https://github.com/quinn-rs/quinn",
   "home": "",
-  "downloads": 167512770,
-  "rank": 275
+  "downloads": 168931739,
+  "rank": 274
  },
  {
   "name": "tokio-stream",
@@ -7416,7 +7397,7 @@
   "n_releases": 21,
   "license": "MIT",
   "python": "1.71",
-  "deps": 611757409,
+  "deps": 614070966,
   "topics": [
    "Asynchronous"
   ],
@@ -7426,7 +7407,26 @@
   "keywords": [],
   "repo": "https://github.com/tokio-rs/tokio",
   "home": "https://tokio.rs",
-  "downloads": 167238918,
+  "downloads": 168723246,
+  "rank": 275
+ },
+ {
+  "name": "tinyvec_macros",
+  "slug": "tinyvec-macros",
+  "summary": "Some macros for tiny containers",
+  "version": "0.1.1",
+  "released": "2023-02-02",
+  "first_release": "2020-08-09",
+  "n_releases": 2,
+  "license": "MIT OR Apache-2.0 OR Zlib",
+  "python": "Not specified",
+  "deps": 789241344,
+  "topics": [],
+  "tags": [],
+  "keywords": [],
+  "repo": "https://github.com/Soveu/tinyvec_macros",
+  "home": "",
+  "downloads": 168349961,
   "rank": 276
  },
  {
@@ -7439,7 +7439,7 @@
   "n_releases": 35,
   "license": "Apache-2.0 OR MIT",
   "python": "1.60",
-  "deps": 672391545,
+  "deps": 674616172,
   "topics": [
    "Asynchronous",
    "Concurrency"
@@ -7457,7 +7457,7 @@
   ],
   "repo": "https://github.com/smol-rs/event-listener",
   "home": "",
-  "downloads": 166264610,
+  "downloads": 167642424,
   "rank": 277
  },
  {
@@ -7470,7 +7470,7 @@
   "n_releases": 7,
   "license": "MIT/Apache-2.0",
   "python": "Not specified",
-  "deps": 667660963,
+  "deps": 669942387,
   "topics": [
    "No standard library",
    "Parsing tools"
@@ -7483,7 +7483,7 @@
   ],
   "repo": "https://github.com/Alexhuszagh/minimal-lexical",
   "home": "",
-  "downloads": 165989919,
+  "downloads": 167384253,
   "rank": 278
  },
  {
@@ -7496,7 +7496,7 @@
   "n_releases": 33,
   "license": "MIT OR Apache-2.0",
   "python": "1.81",
-  "deps": 598561622,
+  "deps": 600784133,
   "topics": [
    "Data structures",
    "Encoding",
@@ -7512,7 +7512,7 @@
   ],
   "repo": "https://github.com/VoidStarKat/half-rs",
   "home": "",
-  "downloads": 165850840,
+  "downloads": 167138712,
   "rank": 279
  },
  {
@@ -7525,7 +7525,7 @@
   "n_releases": 30,
   "license": "(MIT OR Apache-2.0) AND Unicode-3.0",
   "python": "1.36",
-  "deps": 710336676,
+  "deps": 712728543,
   "topics": [
    "text",
    "unicode"
@@ -7540,7 +7540,7 @@
   ],
   "repo": "https://github.com/unicode-rs/unicode-normalization",
   "home": "https://github.com/unicode-rs/unicode-normalization",
-  "downloads": 163341924,
+  "downloads": 164838080,
   "rank": 280
  },
  {
@@ -7553,7 +7553,7 @@
   "n_releases": 15,
   "license": "MIT OR Apache-2.0",
   "python": "Not specified",
-  "deps": 635089555,
+  "deps": 637291622,
   "topics": [
    "No standard library",
    "Rust patterns",
@@ -7569,7 +7569,7 @@
   ],
   "repo": "https://github.com/nvzqz/static-assertions-rs",
   "home": "https://github.com/nvzqz/static-assertions-rs",
-  "downloads": 163222416,
+  "downloads": 164540757,
   "rank": 281
  },
  {
@@ -7582,7 +7582,7 @@
   "n_releases": 23,
   "license": "MIT",
   "python": "Not specified",
-  "deps": 875487936,
+  "deps": 877455058,
   "topics": [
    "No standard library"
   ],
@@ -7595,7 +7595,7 @@
   ],
   "repo": "https://github.com/Gilnaa/memoffset",
   "home": "",
-  "downloads": 163004146,
+  "downloads": 163993773,
   "rank": 282
  },
  {
@@ -7608,7 +7608,7 @@
   "n_releases": 11,
   "license": "MIT OR Apache-2.0",
   "python": "1.95",
-  "deps": 456147450,
+  "deps": 458374399,
   "topics": [
    "Windows APIs"
   ],
@@ -7618,7 +7618,7 @@
   "keywords": [],
   "repo": "https://github.com/microsoft/windows-rs",
   "home": "",
-  "downloads": 162463769,
+  "downloads": 163872304,
   "rank": 283
  },
  {
@@ -7631,7 +7631,7 @@
   "n_releases": 31,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 492978611,
+  "deps": 495310046,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -7646,7 +7646,7 @@
   ],
   "repo": "https://github.com/RustCrypto/hashes",
   "home": "",
-  "downloads": 162157517,
+  "downloads": 163730753,
   "rank": 284
  },
  {
@@ -7659,7 +7659,7 @@
   "n_releases": 32,
   "license": "MIT OR Apache-2.0",
   "python": "1.56",
-  "deps": 633145930,
+  "deps": 635295427,
   "topics": [
    "Data structures"
   ],
@@ -7674,7 +7674,7 @@
   ],
   "repo": "https://github.com/petgraph/fixedbitset",
   "home": "",
-  "downloads": 160607725,
+  "downloads": 161935441,
   "rank": 285
  },
  {
@@ -7687,7 +7687,7 @@
   "n_releases": 29,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 557788813,
+  "deps": 560174128,
   "topics": [
    "Cryptography",
    "Data structures",
@@ -7705,7 +7705,7 @@
   ],
   "repo": "https://github.com/RustCrypto/formats",
   "home": "https://github.com/RustCrypto/formats/tree/master/spki",
-  "downloads": 160064738,
+  "downloads": 161695814,
   "rank": 286
  },
  {
@@ -7718,7 +7718,7 @@
   "n_releases": 4,
   "license": "MIT OR Apache-2.0 OR Zlib",
   "python": "Not specified",
-  "deps": 358441551,
+  "deps": 360714027,
   "topics": [
    "Data structures",
    "No standard library"
@@ -7729,7 +7729,7 @@
   "keywords": [],
   "repo": "https://github.com/Ralith/lru-slab",
   "home": "",
-  "downloads": 159985172,
+  "downloads": 161441805,
   "rank": 287
  },
  {
@@ -7742,7 +7742,7 @@
   "n_releases": 22,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 469780428,
+  "deps": 472056898,
   "topics": [
    "data-structures",
    "no_std"
@@ -7753,7 +7753,7 @@
   ],
   "repo": "https://github.com/djc/hashlink",
   "home": "",
-  "downloads": 159970467,
+  "downloads": 161430947,
   "rank": 288
  },
  {
@@ -7766,7 +7766,7 @@
   "n_releases": 39,
   "license": "MIT OR Apache-2.0",
   "python": "1.85",
-  "deps": 499232320,
+  "deps": 501594150,
   "topics": [
    "Cryptography",
    "No standard library"
@@ -7782,7 +7782,7 @@
   ],
   "repo": "https://github.com/RustCrypto/traits",
   "home": "",
-  "downloads": 159515472,
+  "downloads": 161151516,
   "rank": 289
  },
  {
@@ -7795,13 +7795,13 @@
   "n_releases": 26,
   "license": "Zlib",
   "python": "1.75",
-  "deps": 276754090,
+  "deps": 279431918,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/trifectatechfoundation/zlib-rs",
   "home": "https://github.com/trifectatechfoundation/zlib-rs",
-  "downloads": 157288966,
+  "downloads": 159323592,
   "rank": 290
  },
  {
@@ -7814,7 +7814,7 @@
   "n_releases": 74,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 743965680,
+  "deps": 746211048,
   "topics": [
    "elf",
    "object"
@@ -7829,7 +7829,7 @@
   ],
   "repo": "https://github.com/gimli-rs/object",
   "home": "",
-  "downloads": 157202524,
+  "downloads": 158564908,
   "rank": 291
  },
  {
@@ -7842,7 +7842,7 @@
   "n_releases": 78,
   "license": "MIT OR Apache-2.0",
   "python": "1.64",
-  "deps": 640797060,
+  "deps": 642807061,
   "topics": [
    "Data structures"
   ],
@@ -7857,7 +7857,7 @@
   ],
   "repo": "https://github.com/petgraph/petgraph",
   "home": "",
-  "downloads": 155948038,
+  "downloads": 157190270,
   "rank": 292
  },
  {
@@ -7870,7 +7870,7 @@
   "n_releases": 72,
   "license": "Apache-2.0 OR MIT",
   "python": "1.71",
-  "deps": 712064177,
+  "deps": 714110799,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -7884,7 +7884,7 @@
   ],
   "repo": "https://github.com/taiki-e/pin-project",
   "home": "",
-  "downloads": 155642234,
+  "downloads": 156880857,
   "rank": 293
  },
  {
@@ -7897,7 +7897,7 @@
   "n_releases": 90,
   "license": "Apache-2.0 OR MIT",
   "python": "1.71",
-  "deps": 711838520,
+  "deps": 713884680,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -7911,7 +7911,7 @@
   ],
   "repo": "https://github.com/taiki-e/pin-project",
   "home": "",
-  "downloads": 155511183,
+  "downloads": 156750571,
   "rank": 294
  },
  {
@@ -7924,7 +7924,7 @@
   "n_releases": 37,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 380973227,
+  "deps": 383241865,
   "topics": [
    "No dynamic allocation",
    "No standard library",
@@ -7934,7 +7934,7 @@
   "keywords": [],
   "repo": "https://github.com/dtolnay/ref-cast",
   "home": "",
-  "downloads": 155258903,
+  "downloads": 156723733,
   "rank": 295
  },
  {
@@ -7947,13 +7947,13 @@
   "n_releases": 37,
   "license": "MIT OR Apache-2.0",
   "python": "1.71",
-  "deps": 380956928,
+  "deps": 383225434,
   "topics": [],
   "tags": [],
   "keywords": [],
   "repo": "https://github.com/dtolnay/ref-cast",
   "home": "",
-  "downloads": 155255315,
+  "downloads": 156719983,
   "rank": 296
  },
  {
@@ -7966,7 +7966,7 @@
   "n_releases": 58,
   "license": "Zlib OR Apache-2.0 OR MIT",
   "python": "Not specified",
-  "deps": 502915828,
+  "deps": 505142979,
   "topics": [
    "Encoding",
    "No standard library"
@@ -7981,27 +7981,8 @@
   ],
   "repo": "https://github.com/Lokathor/bytemuck",
   "home": "",
-  "downloads": 155019169,
+  "downloads": 156368405,
   "rank": 297
- },
- {
-  "name": "wit-bindgen",
-  "slug": "wit-bindgen",
-  "summary": "Rust bindings generator and runtime support for WIT and the component model.\nUsed when compiling Rust programs to the component model.",
-  "version": "0.63.0",
-  "released": "2026-10-14",
-  "first_release": "2021-11-16",
-  "n_releases": 73,
-  "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
-  "python": "Not specified",
-  "deps": 374596360,
-  "topics": [],
-  "tags": [],
-  "keywords": [],
-  "repo": "https://github.com/bytecodealliance/wit-bindgen",
-  "home": "",
-  "downloads": 154990102,
-  "rank": 298
  },
  {
   "name": "base64ct",
@@ -8013,7 +7994,7 @@
   "n_releases": 31,
   "license": "Apache-2.0 OR MIT",
   "python": "1.85",
-  "deps": 531305746,
+  "deps": 533537271,
   "topics": [
    "Cryptography",
    "Encoding",
@@ -8033,7 +8014,26 @@
   ],
   "repo": "https://github.com/RustCrypto/formats",
   "home": "https://github.com/RustCrypto/formats/tree/master/base64ct",
-  "downloads": 154757555,
+  "downloads": 156236423,
+  "rank": 298
+ },
+ {
+  "name": "wit-bindgen",
+  "slug": "wit-bindgen",
+  "summary": "Rust bindings generator and runtime support for WIT and the component model.\nUsed when compiling Rust programs to the component model.",
+  "version": "0.63.0",
+  "released": "2026-10-14",
+  "first_release": "2021-11-16",
+  "n_releases": 73,
+  "license": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+  "python": "Not specified",
+  "deps": 376609665,
+  "topics": [],
+  "tags": [],
+  "keywords": [],
+  "repo": "https://github.com/bytecodealliance/wit-bindgen",
+  "home": "",
+  "downloads": 156224261,
   "rank": 299
  },
  {
@@ -8046,7 +8046,7 @@
   "n_releases": 21,
   "license": "MIT OR Apache-2.0",
   "python": "1.60",
-  "deps": 471337289,
+  "deps": 473515382,
   "topics": [
    "No standard library",
    "Rust patterns"
@@ -8060,7 +8060,7 @@
   ],
   "repo": "https://github.com/dtolnay/dyn-clone",
   "home": "",
-  "downloads": 152518516,
+  "downloads": 153905626,
   "rank": 300
  }
 ]
